@@ -443,15 +443,22 @@ async function fetchMaomi() {
   for (const item of snapshot?.entities?.items ?? []) {
     itemInfo.set(String(item.entity_id), { name: item.name ?? '', category: item.category ?? '' })
   }
+  // 海克斯评级（tier S/A/B/C/D）只有 maomi 的 augments 有。同名的回合行（2-1 / 3-2 / 4-2）评级可能不同，
+  // 只取 round === 'all' 的汇总行（一名一条，335 条），并带上 rarity / level / strength / rated。
   result.hexes = (snapshot?.augments ?? [])
+    .filter((a) => (a.round ?? 'all') === 'all')
     .map((a) => ({
       Name: a.name ?? '',
       Tier: a.tier ?? '',
+      Rarity: a.rarity ?? '',
+      Level: a.level ?? 0,
       Samples: a.samples ?? 0,
       AvgPlacement: a.avg_placement ?? 0,
       TopFourRate: (a.top4_rate ?? 0) * 100,
       WinRate: (a.win_rate ?? 0) * 100,
       PlayRate: (a.play_rate ?? 0) * 100,
+      Strength: a.strength ?? 0,
+      Rated: a.rated === true,
     }))
     .filter((h) => h.Name)
   const itemsList = unitEquip?.items ?? []
@@ -524,9 +531,22 @@ function isComplete(name, data) {
   if (name === 'dataj' && (data?.hexes ?? []).length === 0) return false
   return true
 }
+// 缓存形状校验：maomitft 的海克斯映射在 2026-12-22 改为「round=all 汇总行 + Rarity/Level/Strength/Rated」，
+// 旧缓存（777 行、无 Rarity）必须作废重抓，否则新映射永远用不上。
+function cacheShapeOk(name, hit) {
+  if (!hit) return false
+  if (name !== 'maomitft') return true
+  const hexes = hit.data?.hexes ?? []
+  return hexes.length === 0 || hexes.every((h) => typeof h.Rarity === 'string')
+}
 async function sourceOrCache(name, fn) {
   const hit = cache[name]
-  if (hit && Date.now() - hit.fetchedAt < CACHE_MAX_AGE_MS && hit.complete) {
+  if (
+    hit &&
+    Date.now() - hit.fetchedAt < CACHE_MAX_AGE_MS &&
+    hit.complete &&
+    cacheShapeOk(name, hit)
+  ) {
     console.log(`[${name}] fresh cache (${new Date(hit.fetchedAt).toISOString()}), skip fetching`)
     return hit.data
   }
@@ -577,11 +597,12 @@ for (const [sourceName, bucket] of [
     }
   }
 }
-let hexes = dataj.hexes
-let hexesSource = 'dataj'
-if (hexes.length === 0 && maomi.hexes.length > 0) {
-  hexes = maomi.hexes
-  hexesSource = 'maomitft'
+// 海克斯优先 maomitft（唯一带 Tier 评级的源）；dataj 的 /stats/hex 只有统计没有 tier，仅作兜底。
+let hexes = maomi.hexes
+let hexesSource = 'maomitft'
+if (hexes.length === 0 && dataj.hexes.length > 0) {
+  hexes = dataj.hexes
+  hexesSource = 'dataj'
 }
 
 const output = {
