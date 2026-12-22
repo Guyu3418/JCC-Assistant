@@ -1,0 +1,99 @@
+name: update-recommended-data
+
+on:
+  schedule:
+    - cron: '17 0 * * 1'
+    # 周四补跑：源级缓存 6 天内且完整时不访问站点（周一失败才真正重抓）
+    - cron: '17 0 * * 4'
+  workflow_dispatch:
+    inputs:
+      season:
+        description: '赛季数字（默认 19）'
+        required: false
+        default: '19'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-recommended-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      SEASON: ${{ inputs.season || '19' }}
+      GITEE_USER: ${{ vars.GITEE_USER || 'Guyu3418' }}
+      GITEE_DATA_REPO: ${{ vars.GITEE_DATA_REPO || 'jcc-assistant-data' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # 仓库是 sha256 对象格式，actions/checkout 会 git init 成 sha1 导致 "mismatched algorithms"
+      - name: Checkout (sha256-safe, 3 tries)
+        run: |
+          set -e
+          ok=0
+          for attempt in 1 2 3; do
+            rm -rf .git
+            git init -q --object-format=sha256 .
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            if git fetch --depth=1 origin main && git checkout -B main FETCH_HEAD; then ok=1; break; fi
+            echo "checkout attempt $attempt failed"
+            sleep 10
+          done
+          test "$ok" = 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch and merge recommended data (3 tries)
+        run: |
+          set -e
+          ok=0
+          for attempt in 1 2 3; do
+            if node scripts/fetch-recommended.mjs "$SEASON"; then ok=1; break; fi
+            echo "fetch attempt $attempt failed"
+            sleep 20
+          done
+          test "$ok" = 1
+      - name: Commit data to GitHub (3 tries)
+        run: |
+          set -e
+          git add -f "data/recommended/s${SEASON}.json"
+          [ -f "data/ci-cache/s${SEASON}.json" ] && git add -f "data/ci-cache/s${SEASON}.json"
+          if git diff --cached --quiet; then
+            echo 'no data change'
+            exit 0
+          fi
+          git commit -m "chore(data): refresh recommended s${SEASON}"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            echo "push attempt $attempt failed"
+            sleep 15
+          done
+          exit 1
+      - name: Mirror data to Gitee (3 tries)
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+        run: |
+          set -e
+          if [ -z "$GITEE_TOKEN" ]; then echo 'GITEE_TOKEN secret missing'; exit 1; fi
+          if [ ! -f "data/recommended/s${SEASON}.json" ]; then echo 'data file missing'; exit 0; fi
+          rm -rf /tmp/gitee-data
+          mkdir -p /tmp/gitee-data/data/recommended
+          cp "data/recommended/s${SEASON}.json" /tmp/gitee-data/data/recommended/
+          cd /tmp/gitee-data
+          # Gitee 空仓库是 sha1 对象格式，单独建 sha1 小仓库再推（只含数据文件）
+          git init -q .
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "data/recommended/s${SEASON}.json"
+          git commit -q -m "chore(data): recommended s${SEASON}"
+          for attempt in 1 2 3; do
+            if git push --force "https://oauth2:${GITEE_TOKEN}@gitee.com/${GITEE_USER}/${GITEE_DATA_REPO}.git" HEAD:main; then exit 0; fi
+            echo "gitee push attempt $attempt failed"
+            sleep 15
+          done
+          exit 1

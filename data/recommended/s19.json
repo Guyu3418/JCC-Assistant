@@ -1,0 +1,7485 @@
+{
+ "Schema": 1,
+ "Season": 19,
+ "GeneratedAt": "2026-12-21T05:51:32.005Z",
+ "Sources": {
+  "LineUps": "datatft",
+  "Hexes": "dataj"
+ },
+ "LineUps": [
+  {
+   "LineUpName": "6护卫萨勒芬妮",
+   "Tier": "S",
+   "WinRate": 12.4,
+   "TopFourRate": 53.7,
+   "PickRate": 0.91,
+   "AverageRank": 4.3589,
+   "Tags": [
+    "6级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "内瑟斯",
+     "EquipmentNames": [
+      "大天使之杖",
+      "汲取剑",
+      "泰坦的坚决"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "莉莉娅",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "凯南",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "贾克斯",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "盖伦",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "萨勒芬妮",
+     "EquipmentNames": [
+      "虚空之杖",
+      "莫雷洛秘典",
+      "朔极之矛"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "烈娜塔·戈拉斯克",
+     "EquipmentNames": [
+      "大天使之杖",
+      "海克斯科技枪刃",
+      "大天使之杖"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    }
+   ]
+  },
+  {
+   "LineUpName": "爵士乐凯尔",
+   "Tier": "S",
+   "WinRate": 10.9,
+   "TopFourRate": 52.6,
+   "PickRate": 0.93,
+   "AverageRank": 4.3723,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "约里克",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "振奋盔甲",
+      "狂徒铠甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "加里奥",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奥拉夫",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "洛克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "斯维因",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "凯尔",
+     "EquipmentNames": [
+      "鬼索的狂暴之刃",
+      "珠光护手",
+      "巨人捕手"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "梅尔",
+     "EquipmentNames": [
+      "莫雷洛秘典",
+      "虚空之杖",
+      "朔极之矛"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "史密奇",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "巴德",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "4舞者 永恩",
+   "Tier": "S",
+   "WinRate": 10.6,
+   "TopFourRate": 61.1,
+   "PickRate": 0.3,
+   "AverageRank": 4.0341,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "盖伦",
+     "EquipmentNames": [
+      "斯特拉克的挑战护手",
+      "斯特拉克的挑战护手",
+      "冕卫"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "凯隐",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "佛耶戈",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "厄斐琉斯",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "亚索",
+     "EquipmentNames": [
+      "夜之锋刃",
+      "正义之手",
+      "无尽之刃"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奈德丽",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "永恩",
+     "EquipmentNames": [
+      "夜之锋刃",
+      "正义之手",
+      "无尽之刃"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "海之歌 艾希 俄洛伊",
+   "Tier": "A",
+   "WinRate": 15.4,
+   "TopFourRate": 58.3,
+   "PickRate": 1.08,
+   "AverageRank": 4.0703,
+   "Tags": [
+    "6级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "俄洛伊",
+     "EquipmentNames": [
+      "冕卫",
+      "振奋盔甲",
+      "石像鬼石板甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "布隆",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "雷克顿",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "塔里克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "艾希",
+     "EquipmentNames": [
+      "海妖之怒",
+      "鬼索的狂暴之刃",
+      "锐利之刃"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "萨勒芬妮",
+     "EquipmentNames": [
+      "朔极之矛",
+      "虚空之杖",
+      "莫雷洛秘典"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "巴德",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "高能流行萨勒芬妮",
+   "Tier": "A",
+   "WinRate": 14.7,
+   "TopFourRate": 49.3,
+   "PickRate": 0.34,
+   "AverageRank": 4.4885,
+   "Tags": [
+    "4/5级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "可酷伯",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "振奋盔甲",
+      "狂徒铠甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "斯维因",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "盖伦",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "崔丝塔娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "璐璐",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "萨勒芬妮",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "提莫",
+     "EquipmentNames": [
+      "虚空之杖",
+      "朔极之矛",
+      "莫雷洛秘典"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "吉格斯",
+     "EquipmentNames": [
+      "鬼索的狂暴之刃",
+      "珠光护手",
+      "强袭者的链枷"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    }
+   ]
+  },
+  {
+   "LineUpName": "五杀乐队莫德凯撒",
+   "Tier": "A",
+   "WinRate": 15.6,
+   "TopFourRate": 57.7,
+   "PickRate": 0.54,
+   "AverageRank": 4.0762,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "盖伦",
+     "EquipmentNames": [
+      "斯特拉克的挑战护手",
+      "石像鬼石板甲",
+      "冕卫"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "芮尔",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "约里克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "佛耶戈",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奥拉夫",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "莫德凯撒",
+     "EquipmentNames": [
+      "夜之锋刃",
+      "鬼索的狂暴之刃",
+      "泰坦的坚决"
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "梅尔",
+     "EquipmentNames": [
+      "虚空之杖",
+      "蓝霸符",
+      "莫雷洛秘典"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 1
+    },
+    {
+     "HeroName": "卡尔萨斯",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奈德丽",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "合奏十七 娑娜",
+   "Tier": "A",
+   "WinRate": 53.3,
+   "TopFourRate": 74,
+   "PickRate": 0.06,
+   "AverageRank": 2.8156,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "盖伦",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "斯维因",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "加里奥",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蒙多医生",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "狂徒铠甲",
+      "冕卫"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "史密奇",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "阿狸",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "梅尔",
+     "EquipmentNames": [
+      "虚空之杖",
+      "红霸符",
+      "朔极之矛"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "娑娜",
+     "EquipmentNames": [
+      "蓝霸符",
+      "鬼索的狂暴之刃",
+      "适应性头盔"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "凯南强化",
+   "Tier": "A",
+   "WinRate": 12.3,
+   "TopFourRate": 63.6,
+   "PickRate": 0.13,
+   "AverageRank": 3.8867,
+   "Tags": [
+    "4/5级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "内瑟斯",
+     "EquipmentNames": [
+      "狂徒铠甲",
+      "日炎斗篷",
+      "离子火花"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "艾克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "莉莉娅",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "凯南",
+     "EquipmentNames": [
+      "珠光护手",
+      "夜之锋刃",
+      "正义之手"
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "贾克斯",
+     "EquipmentNames": [
+      "汲取剑",
+      "朔极之矛",
+      "泰坦的坚决"
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "赛娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "爵士乐猫咪金克丝",
+   "Tier": "A",
+   "WinRate": 8.4,
+   "TopFourRate": 47.6,
+   "PickRate": 0.35,
+   "AverageRank": 4.5994,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "希瓦娜",
+     "EquipmentNames": [
+      "狂徒铠甲",
+      "石像鬼石板甲",
+      "振奋盔甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "加里奥",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "安妮",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "布隆",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "悠米",
+     "EquipmentNames": [
+      "蓝霸符",
+      "珠光护手",
+      "强袭者的链枷"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "梅尔",
+     "EquipmentNames": [
+      "虚空之杖",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "史密奇",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "金克丝",
+     "EquipmentNames": [
+      "无尽之刃",
+      "鬼索的狂暴之刃",
+      "最后的轻语"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "卢锡安",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "护卫 芸阿娜",
+   "Tier": "A",
+   "WinRate": 9.5,
+   "TopFourRate": 56.2,
+   "PickRate": 0.08,
+   "AverageRank": 4.2119,
+   "Tags": [
+    "4/5级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "莉莉娅",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "内瑟斯",
+     "EquipmentNames": [
+      "汲取剑",
+      "泰坦的坚决",
+      "大天使之杖"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "凯南",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "贾克斯",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "芸阿娜",
+     "EquipmentNames": [
+      "鬼索的狂暴之刃",
+      "无尽之刃",
+      "最后的轻语"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "萨勒芬妮",
+     "EquipmentNames": [
+      "蓝霸符",
+      "莫雷洛秘典",
+      "虚空之杖"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    }
+   ]
+  },
+  {
+   "LineUpName": "7离子火花金克丝",
+   "Tier": "B",
+   "WinRate": 12.6,
+   "TopFourRate": 48.2,
+   "PickRate": 0.5,
+   "AverageRank": 4.5208,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "希瓦娜",
+     "EquipmentNames": [
+      "狂徒铠甲",
+      "石像鬼石板甲",
+      "振奋盔甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "提伯斯",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "格温",
+     "EquipmentNames": [
+      "珠光护手",
+      "正义之手",
+      "红霸符"
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "伊莉丝",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蒙多医生",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "安妮",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "阿萝拉",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "厄运小姐",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "金克丝",
+     "EquipmentNames": [
+      "无尽之刃",
+      "鬼索的狂暴之刃",
+      "最后的轻语"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "主宰薇恩",
+   "Tier": "B",
+   "WinRate": 7.8,
+   "TopFourRate": 46.5,
+   "PickRate": 0.27,
+   "AverageRank": 4.7125,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "奥拉夫",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "约里克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "芮尔",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "布隆",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "扎克",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "振奋盔甲",
+      "狂徒铠甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "纳尔",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "德莱文",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "薇恩",
+     "EquipmentNames": [
+      "鬼索的狂暴之刃",
+      "无尽之刃",
+      "海妖之怒"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "崔斯特",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "玛尔扎哈阿木木",
+   "Tier": "B",
+   "WinRate": 6.3,
+   "TopFourRate": 40.7,
+   "PickRate": 0.05,
+   "AverageRank": 4.9376,
+   "Tags": [
+    "7/8级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "阿木木",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "天才纹章",
+      "狂徒铠甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "艾克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "蒙多医生",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "纳什男爵",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "拉克丝",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "妮蔻",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "拉露恩",
+     "EquipmentNames": [
+      "莫雷洛秘典",
+      "珠光护手",
+      "虚空之杖"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "玛尔扎哈",
+     "EquipmentNames": [
+      "强袭者的链枷",
+      "珠光护手",
+      "班克斯的魔法帽"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    }
+   ]
+  },
+  {
+   "LineUpName": "国风金克丝",
+   "Tier": "B",
+   "WinRate": 11.1,
+   "TopFourRate": 50.8,
+   "PickRate": 0.22,
+   "AverageRank": 4.4352,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "孙悟空",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "振奋盔甲",
+      "冕卫"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "俄洛伊",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "加里奥",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "卢锡安",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "李青",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "迦娜",
+     "EquipmentNames": [
+      "异兽绘卷",
+      "朔极之矛",
+      "莫雷洛秘典"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "悠米",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "霞",
+     "EquipmentNames": [
+      "无尽之刃",
+      "朔极之矛",
+      "强袭者的链枷"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "爵士乐泽丽",
+   "Tier": "B",
+   "WinRate": 21.7,
+   "TopFourRate": 47.7,
+   "PickRate": 0.04,
+   "AverageRank": 4.5027,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "加里奥",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "芮尔",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蒙多医生",
+     "EquipmentNames": [
+      "坚定之心",
+      "振奋盔甲",
+      "石像鬼石板甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "努努和威朗普",
+     "EquipmentNames": [
+      "莫雷洛秘典",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "巴德",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "史密奇",
+     "EquipmentNames": [
+      "无尽之刃",
+      "夜之锋刃",
+      "斯特拉克的挑战护手"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "泽丽",
+     "EquipmentNames": [
+      "无尽之刃",
+      "朔极之矛",
+      "最后的轻语"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "天才 永恩阿狸",
+   "Tier": "B",
+   "WinRate": 8.7,
+   "TopFourRate": 46.9,
+   "PickRate": 0.47,
+   "AverageRank": 4.7159,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "盖伦",
+     "EquipmentNames": [
+      "斯特拉克的挑战护手",
+      "斯特拉克的挑战护手",
+      "石像鬼石板甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蒙多医生",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "佛耶戈",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "永恩",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "拉露恩",
+     "EquipmentNames": [
+      "莫雷洛秘典",
+      "珠光护手",
+      "朔极之矛"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "玛尔扎哈",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "阿狸",
+     "EquipmentNames": [
+      "珠光护手",
+      "朔极之矛",
+      "强袭者的链枷"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "编舞师月男",
+   "Tier": "C",
+   "WinRate": 19,
+   "TopFourRate": 50.1,
+   "PickRate": 0.55,
+   "AverageRank": 4.3979,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蒙多医生",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "盖伦",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "斯特拉克的挑战护手",
+      "冕卫"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "阿狸",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奈德丽",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "拉露恩",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "璐璐",
+     "EquipmentNames": [
+      "朔极之矛",
+      "蓝霸符",
+      "适应性头盔"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "厄斐琉斯",
+     "EquipmentNames": [
+      "鬼索的狂暴之刃",
+      "无尽之刃",
+      "最后的轻语"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "爆梗重拳瑟提",
+   "Tier": "C",
+   "WinRate": 3.8,
+   "TopFourRate": 54.1,
+   "PickRate": 0,
+   "AverageRank": 4.4465,
+   "Tags": [
+    "4/5级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "伊莉丝",
+     "EquipmentNames": [
+      "薄暮法袍",
+      "日炎斗篷",
+      "石像鬼石板甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "永恩",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "拉露恩",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "瑟提",
+     "EquipmentNames": [
+      "正义之手",
+      "无尽之刃",
+      "夜之锋刃"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "凯隐",
+     "EquipmentNames": [
+      "无尽之刃",
+      "正义之手",
+      "斯特拉克的挑战护手"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    }
+   ]
+  },
+  {
+   "LineUpName": "赌卡尔萨斯",
+   "Tier": "C",
+   "WinRate": 7.6,
+   "TopFourRate": 49,
+   "PickRate": 0.03,
+   "AverageRank": 4.6118,
+   "Tags": [
+    "6级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "安妮",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "狂徒铠甲",
+      "振奋盔甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "约里克",
+     "EquipmentNames": [
+      "离子火花",
+      "狂徒铠甲",
+      "振奋盔甲"
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "古拉加斯",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奥拉夫",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "佛耶戈",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "卡尔萨斯",
+     "EquipmentNames": [
+      "珠光护手",
+      "蓝霸符",
+      "巨人捕手"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "凯尔",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "牛头阿萝拉",
+   "Tier": "C",
+   "WinRate": 2.8,
+   "TopFourRate": 23.6,
+   "PickRate": 0.01,
+   "AverageRank": 5.8597,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "斯维因",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "加里奥",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "洛克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "阿利斯塔",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "振奋盔甲",
+      "狂徒铠甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "巴德",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "梅尔",
+     "EquipmentNames": [
+      "虚空之杖",
+      "莫雷洛秘典",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "派克",
+     "EquipmentNames": [
+      "汲取剑",
+      "斯特拉克的挑战护手",
+      "夜之锋刃"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "阿萝拉",
+     "EquipmentNames": [
+      "朔极之矛",
+      "珠光护手",
+      "班克斯的魔法帽"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "收菜真实伤害亚索",
+   "Tier": "D",
+   "WinRate": 5.7,
+   "TopFourRate": 26.9,
+   "PickRate": 0.03,
+   "AverageRank": 5.7191,
+   "Tags": [
+    "7/8级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蒙多医生",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "凯南",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "艾克",
+     "EquipmentNames": [
+      "秘法手套",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "永恩",
+     "EquipmentNames": [
+      "秘法手套",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "亚索",
+     "EquipmentNames": [
+      "夜之锋刃",
+      "正义之手",
+      "无尽之刃"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "阿卡丽",
+     "EquipmentNames": [
+      "正义之手",
+      "珠光护手",
+      "夜之锋刃"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "厄运小姐",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "赛娜",
+     "EquipmentNames": [
+      "无尽之刃",
+      "朔极之矛",
+      "最后的轻语"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "爵士乐薇恩",
+   "Tier": "D",
+   "WinRate": 11.7,
+   "TopFourRate": 45.5,
+   "PickRate": 0,
+   "AverageRank": 4.5586,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "芮尔",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "冕卫",
+      "振奋盔甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "加里奥",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "斯维因",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "派克",
+     "EquipmentNames": [
+      "斯特拉克的挑战护手",
+      "夜之锋刃",
+      "正义之手"
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "弗拉基米尔",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "薇恩",
+     "EquipmentNames": [
+      "鬼索的狂暴之刃",
+      "最后的轻语",
+      "海妖之怒"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "莎弥拉",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "卡蜜尔",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "史密奇",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "安妮专属强化",
+   "Tier": "D",
+   "WinRate": 6.2,
+   "TopFourRate": 51.6,
+   "PickRate": 0.01,
+   "AverageRank": 4.4231,
+   "Tags": [
+    "6级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "提伯斯",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "振奋盔甲",
+      "狂徒铠甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "希瓦娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "伊莉丝",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "格温",
+     "EquipmentNames": [
+      "虚空之杖",
+      "珠光护手",
+      "夜之锋刃"
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "安妮",
+     "EquipmentNames": [
+      "珠光护手",
+      "强袭者的链枷",
+      "纳什之牙"
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "金克丝",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "阿萝拉",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "kda萨勒芬妮",
+   "Tier": "D",
+   "WinRate": 5.4,
+   "TopFourRate": 28.1,
+   "PickRate": 0.02,
+   "AverageRank": 5.6593,
+   "Tags": [
+    "4/5级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "古拉加斯",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "振奋盔甲",
+      "狂徒铠甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "艾克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "伊芙琳",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "莉莉娅",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "妮蔻",
+     "EquipmentNames": [
+      "珠光护手",
+      "朔极之矛",
+      "强袭者的链枷"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "萨勒芬妮",
+     "EquipmentNames": [
+      "莫雷洛秘典",
+      "朔极之矛",
+      "虚空之杖"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "阿卡丽",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "4安可伊泽瑞尔",
+   "Tier": "D",
+   "WinRate": 0.7,
+   "TopFourRate": 21.6,
+   "PickRate": 0,
+   "AverageRank": 5.8681,
+   "Tags": [
+    "6级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "内瑟斯",
+     "EquipmentNames": [
+      "冕卫",
+      "泰坦的坚决",
+      "坚定之心"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "加里奥",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "瑟提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "伊泽瑞尔",
+     "EquipmentNames": [
+      "无尽之刃",
+      "朔极之矛",
+      "强袭者的链枷"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "卢锡安",
+     "EquipmentNames": [
+      "无尽之刃",
+      "海克斯科技枪刃",
+      "强袭者的链枷"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "烬",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "妮蔻",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "狂斧渐强音 奥拉夫",
+   "Tier": "D",
+   "WinRate": 1.1,
+   "TopFourRate": 27.8,
+   "PickRate": 0,
+   "AverageRank": 5.5027,
+   "Tags": [
+    "4/5级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "安妮",
+     "EquipmentNames": [
+      "振奋盔甲",
+      "狂徒铠甲",
+      "石像鬼石板甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "约里克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "扎克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "艾克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "布隆",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奥拉夫",
+     "EquipmentNames": [
+      "无尽之刃",
+      "海妖之怒",
+      "鬼索的狂暴之刃"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "纳尔",
+     "EquipmentNames": [
+      "锐利之刃",
+      "最后的轻语",
+      "海妖之怒"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    }
+   ]
+  },
+  {
+   "LineUpName": "舞者 佛耶戈",
+   "Tier": "D",
+   "WinRate": 2.6,
+   "TopFourRate": 39.5,
+   "PickRate": 0,
+   "AverageRank": 5.1153,
+   "Tags": [
+    "7/8级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "阿木木",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "振奋盔甲",
+      "石像鬼石板甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "盖伦",
+     "EquipmentNames": [
+      "日炎斗篷",
+      "薄暮法袍",
+      "振奋盔甲"
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "佛耶戈",
+     "EquipmentNames": [
+      "夜之锋刃",
+      "正义之手",
+      "无尽之刃"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "贝蕾亚",
+     "EquipmentNames": [
+      "泰坦的坚决",
+      "汲取剑",
+      "斯特拉克的挑战护手"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "约里克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "卡蜜尔",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奥拉夫",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 6
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "永恩",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "赌卡特琳娜",
+   "Tier": "D",
+   "WinRate": 0,
+   "TopFourRate": 20,
+   "PickRate": 0,
+   "AverageRank": 5.7,
+   "Tags": [
+    "4/5级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "内瑟斯",
+     "EquipmentNames": [
+      "离子火花",
+      "日炎斗篷",
+      "薄暮法袍"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "锤石",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "卡特琳娜",
+     "EquipmentNames": [
+      "正义之手",
+      "强袭者的链枷",
+      "珠光护手"
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "永恩",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "凯隐",
+     "EquipmentNames": [
+      "泰坦的坚决",
+      "斯特拉克的挑战护手",
+      "汲取剑"
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "佛耶戈",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "烈娜塔·戈拉斯克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "四射德莱文",
+   "Tier": "D",
+   "WinRate": 2,
+   "TopFourRate": 19.2,
+   "PickRate": 0.05,
+   "AverageRank": 6.0241,
+   "Tags": [
+    "7/8级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "布隆",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "振奋盔甲",
+      "狂徒铠甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "古拉加斯",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "俄洛伊",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "阿木木",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "德莱文",
+     "EquipmentNames": [
+      "锐利之刃",
+      "无尽之刃",
+      "朔极之矛"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "崔斯特",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "卡莎",
+     "EquipmentNames": [
+      "鬼索的狂暴之刃",
+      "最后的轻语",
+      "红霸符"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "纳尔",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "伊莉丝强化",
+   "Tier": "D",
+   "WinRate": 6.7,
+   "TopFourRate": 44,
+   "PickRate": 0,
+   "AverageRank": 4.7092,
+   "Tags": [
+    "4/5级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "安妮",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "俄洛伊",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "振奋盔甲",
+      "狂徒铠甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "伊莉丝",
+     "EquipmentNames": [
+      "正义之手",
+      "珠光护手",
+      "强袭者的链枷"
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "格温",
+     "EquipmentNames": [
+      "虚空之杖",
+      "珠光护手",
+      "班克斯的魔法帽"
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "瑟提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "希瓦娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "斯维因",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "加里奥",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "古典乐 烬",
+   "Tier": "D",
+   "WinRate": 9.8,
+   "TopFourRate": 39.5,
+   "PickRate": 0.04,
+   "AverageRank": 4.9781,
+   "Tags": [
+    "速升8级"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "锤石",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "冕卫",
+      "振奋盔甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "加里奥",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "弗拉基米尔",
+     "EquipmentNames": [
+      "莫雷洛秘典",
+      "蓝霸符",
+      "珠光护手"
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "内瑟斯",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "奎桑提",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 2,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "史密奇",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "烬",
+     "EquipmentNames": [
+      "无尽之刃",
+      "锐利之刃",
+      "最后的轻语"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "卢锡安",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "梅尔",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 7
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  },
+  {
+   "LineUpName": "莉莉娅强化",
+   "Tier": "D",
+   "WinRate": 1.6,
+   "TopFourRate": 22.9,
+   "PickRate": 0,
+   "AverageRank": 5.8865,
+   "Tags": [
+    "4/5级追三星"
+   ],
+   "LineUpUnits": [
+    {
+     "HeroName": "古拉加斯",
+     "EquipmentNames": [
+      "石像鬼石板甲",
+      "振奋盔甲",
+      "狂徒铠甲"
+     ],
+     "Position": {
+      "Item1": 1,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "莉莉娅",
+     "EquipmentNames": [
+      "大天使之杖",
+      "泰坦的坚决",
+      "汲取剑"
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "艾克",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "蕾欧娜",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 3
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "伊芙琳",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 4
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "阿卡丽",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 3,
+      "Item2": 5
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    },
+    {
+     "HeroName": "妮蔻",
+     "EquipmentNames": [
+      "虚空之杖",
+      "莫雷洛秘典",
+      "朔极之矛"
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 1
+     },
+     "PositionLayer": 0,
+     "HeroStar": 3
+    },
+    {
+     "HeroName": "卡莎",
+     "EquipmentNames": [
+      "",
+      "",
+      ""
+     ],
+     "Position": {
+      "Item1": 4,
+      "Item2": 2
+     },
+     "PositionLayer": 0,
+     "HeroStar": 0
+    }
+   ]
+  }
+ ],
+ "EquipmentData": {
+  "伊莉丝": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "佐伊": [
+   "珠光护手",
+   "纳什之牙",
+   "朔极之矛"
+  ],
+  "凯南": [
+   "夜之锋刃",
+   "正义之手",
+   "珠光护手"
+  ],
+  "凯隐": [
+   "夜之锋刃",
+   "正义之手",
+   "无尽之刃"
+  ],
+  "卡特琳娜": [
+   "夜之锋刃",
+   "正义之手",
+   "珠光护手"
+  ],
+  "可酷伯": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "吉格斯": [
+   "鬼索的狂暴之刃",
+   "珠光护手",
+   "朔极之矛"
+  ],
+  "塔里克": [
+   "薄暮法袍",
+   "圣盾使的誓约",
+   "日炎斗篷"
+  ],
+  "奥拉夫": [
+   "鬼索的狂暴之刃",
+   "无尽之刃",
+   "海妖之怒"
+  ],
+  "妮蔻": [
+   "珠光护手",
+   "朔极之矛",
+   "强袭者的链枷"
+  ],
+  "瑟提": [
+   "正义之手",
+   "无尽之刃",
+   "泰坦的坚决"
+  ],
+  "纳尔": [
+   "鬼索的狂暴之刃",
+   "无尽之刃",
+   "海妖之怒"
+  ],
+  "芸阿娜": [
+   "鬼索的狂暴之刃",
+   "无尽之刃",
+   "最后的轻语"
+  ],
+  "莉莉娅": [
+   "大天使之杖",
+   "汲取剑",
+   "泰坦的坚决"
+  ],
+  "韦鲁斯": [
+   "锐利之刃",
+   "无尽之刃",
+   "朔极之矛"
+  ],
+  "伊泽瑞尔": [
+   "鬼索的狂暴之刃",
+   "无尽之刃",
+   "海妖之怒"
+  ],
+  "俄洛伊": [
+   "石像鬼石板甲",
+   "圣盾使的誓约",
+   "振奋盔甲"
+  ],
+  "内瑟斯": [
+   "大天使之杖",
+   "汲取剑",
+   "泰坦的坚决"
+  ],
+  "卡尔萨斯": [
+   "蓝霸符",
+   "珠光护手",
+   "班克斯的魔法帽"
+  ],
+  "卡蜜尔": [
+   "汲取剑",
+   "斯特拉克的挑战护手",
+   "泰坦的坚决"
+  ],
+  "卢锡安": [
+   "无尽之刃",
+   "最后的轻语",
+   "朔极之矛"
+  ],
+  "古拉加斯": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "奇亚娜": [
+   "夜之锋刃",
+   "正义之手",
+   "正义之手"
+  ],
+  "安妮": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "崔丝塔娜": [
+   "鬼索的狂暴之刃",
+   "无尽之刃",
+   "最后的轻语"
+  ],
+  "拉克丝": [
+   "巨人捕手",
+   "珠光护手",
+   "班克斯的魔法帽"
+  ],
+  "烈娜塔·戈拉斯克": [
+   "大天使之杖",
+   "蓝霸符",
+   "海克斯科技枪刃"
+  ],
+  "璐璐": [
+   "莫雷洛秘典",
+   "朔极之矛",
+   "虚空之杖"
+  ],
+  "艾希": [
+   "鬼索的狂暴之刃",
+   "无尽之刃",
+   "海妖之怒"
+  ],
+  "莎弥拉": [
+   "蓝霸符",
+   "锐利之刃",
+   "锐利之刃"
+  ],
+  "贾克斯": [
+   "汲取剑",
+   "朔极之矛",
+   "泰坦的坚决"
+  ],
+  "雷克顿": [
+   "汲取剑",
+   "斯特拉克的挑战护手",
+   "泰坦的坚决"
+  ],
+  "伊芙琳": [
+   "正义之手",
+   "珠光护手",
+   "纳什之牙"
+  ],
+  "佛耶戈": [
+   "夜之锋刃",
+   "正义之手",
+   "无尽之刃"
+  ],
+  "加里奥": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "卡莎": [
+   "锐利之刃",
+   "鬼索的狂暴之刃",
+   "海妖之怒"
+  ],
+  "奎桑提": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "巴德": [
+   "莫雷洛秘典",
+   "朔极之矛",
+   "虚空之杖"
+  ],
+  "布隆": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "德莱文": [
+   "无尽之刃",
+   "最后的轻语",
+   "朔极之矛"
+  ],
+  "提伯斯": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "斯维因": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "玛尔扎哈": [
+   "巨人捕手",
+   "珠光护手",
+   "班克斯的魔法帽"
+  ],
+  "艾克": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "贝蕾亚": [
+   "汲取剑",
+   "斯特拉克的挑战护手",
+   "泰坦的坚决"
+  ],
+  "赛娜": [
+   "无尽之刃",
+   "最后的轻语",
+   "朔极之矛"
+  ],
+  "辛德拉": [
+   "蓝霸符",
+   "珠光护手",
+   "班克斯的魔法帽"
+  ],
+  "阿木木": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "亚索": [
+   "夜之锋刃",
+   "正义之手",
+   "无尽之刃"
+  ],
+  "凯尔": [
+   "巨人捕手",
+   "鬼索的狂暴之刃",
+   "珠光护手"
+  ],
+  "孙悟空": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "希瓦娜": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "悠米": [
+   "蓝霸符",
+   "莫雷洛秘典",
+   "虚空之杖"
+  ],
+  "扎克": [
+   "石像鬼石板甲",
+   "振奋盔甲",
+   "狂徒铠甲"
+  ],
+  "拉露恩": [
+   "蓝霸符",
+   "莫雷洛秘典",
+   "虚空之杖"
+  ],
+  "格雷福斯": [
+   "夜之锋刃",
+   "正义之手",
+   "最后的轻语"
+  ],
+  "梅尔": [
+   "莫雷洛秘典",
+   "朔极之矛",
+   "虚空之杖"
+  ],
+  "永恩": [
+   "夜之锋刃",
+   "正义之手",
+   "珠光护手"
+  ],
+  "洛克": [
+   "夜之锋刃",
+   "正义之手",
+   "珠光护手"
+  ],
+  "盖伦": [
+   "斯特拉克的挑战护手",
+   "冕卫",
+   "石像鬼石板甲"
+  ],
+  "蕾欧娜": [
+   "斯特拉克的挑战护手",
+   "冕卫",
+   "石像鬼石板甲"
+  ],
+  "约里克": [
+   "振奋盔甲",
+   "石像鬼石板甲",
+   "狂徒铠甲"
+  ],
+  "萨勒芬妮": [
+   "莫雷洛秘典",
+   "珠光护手",
+   "巨人捕手"
+  ],
+  "崔斯特": [
+   "鬼索的狂暴之刃",
+   "虚空之杖",
+   "珠光护手"
+  ],
+  "阿狸": [
+   "蓝霸符",
+   "珠光护手",
+   "强袭者的链枷"
+  ],
+  "史密奇": [
+   "汲取剑",
+   "斯特拉克的挑战护手",
+   "泰坦的坚决"
+  ],
+  "努努和威朗普": [
+   "虚空之杖",
+   "莫雷洛秘典",
+   "珠光护手"
+  ],
+  "金克丝": [
+   "无尽之刃",
+   "鬼索的狂暴之刃",
+   "最后的轻语"
+  ],
+  "奈德丽": [
+   "虚空之杖",
+   "珠光护手",
+   "五杀乐队纹章"
+  ],
+  "莫德凯撒": [
+   "夜之锋刃",
+   "鬼索的狂暴之刃",
+   "水银"
+  ],
+  "芮尔": [
+   "振奋盔甲",
+   "石像鬼石板甲",
+   "狂徒铠甲"
+  ],
+  "格温": [
+   "虚空之杖",
+   "莫雷洛秘典",
+   "珠光护手"
+  ],
+  "泽丽": [
+   "无尽之刃",
+   "朔极之矛",
+   "最后的轻语"
+  ],
+  "蒙多医生": [
+   "振奋盔甲",
+   "石像鬼石板甲",
+   "狂徒铠甲"
+  ],
+  "厄斐琉斯": [
+   "无尽之刃",
+   "鬼索的狂暴之刃",
+   "海妖之怒"
+  ],
+  "阿萝拉": [
+   "朔极之矛",
+   "莫雷洛秘典",
+   "珠光护手"
+  ],
+  "洛": [
+   "虚空之杖",
+   "莫雷洛秘典",
+   "适应性头盔"
+  ],
+  "薇恩": [
+   "无尽之刃",
+   "鬼索的狂暴之刃",
+   "海妖之怒"
+  ],
+  "霞": [
+   "无尽之刃",
+   "朔极之矛",
+   "最后的轻语"
+  ],
+  "提莫": [
+   "朔极之矛",
+   "班克斯的魔法帽",
+   "珠光护手"
+  ],
+  "厄运小姐": [
+   "无尽之刃",
+   "朔极之矛",
+   "最后的轻语"
+  ],
+  "蔚": [
+   "汲取剑",
+   "斯特拉克的挑战护手",
+   "泰坦的坚决"
+  ],
+  "娑娜": [
+   "鬼索的狂暴之刃",
+   "蓝霸符",
+   "适应性头盔"
+  ],
+  "李青": [
+   "汲取剑",
+   "斯特拉克的挑战护手",
+   "天祈绘卷"
+  ],
+  "迦娜": [
+   "莫雷洛秘典",
+   "适应性头盔",
+   "天祈绘卷"
+  ],
+  "弗拉基米尔": [
+   "朔极之矛",
+   "纳什之牙",
+   "珠光护手"
+  ],
+  "阿卡丽(真实伤害)": [
+   "夜之锋刃",
+   "珠光护手",
+   "正义之手"
+  ],
+  "派克": [
+   "无尽之刃",
+   "夜之锋刃",
+   "正义之手"
+  ],
+  "阿利斯塔": [
+   "斯特拉克的挑战护手",
+   "振奋盔甲",
+   "石像鬼石板甲"
+  ],
+  "锤石": [
+   "冕卫",
+   "振奋盔甲",
+   "石像鬼石板甲"
+  ],
+  "纳什男爵": [
+   "蓝霸符",
+   "珠光护手",
+   "强袭者的链枷"
+  ],
+  "烬": [
+   "无尽之刃",
+   "最后的轻语",
+   "锐利之刃"
+  ],
+  "塔莉娅": [
+   "纳什之牙",
+   "莫雷洛秘典",
+   "珠光护手"
+  ],
+  "阿卡丽(K/DA)": [
+   "红霸符",
+   "鬼索的狂暴之刃",
+   "非主流纹章"
+  ]
+ },
+ "EquipmentSources": {
+  "伊莉丝": "datatft",
+  "佐伊": "datatft",
+  "凯南": "datatft",
+  "凯隐": "datatft",
+  "卡特琳娜": "datatft",
+  "可酷伯": "datatft",
+  "吉格斯": "datatft",
+  "塔里克": "datatft",
+  "奥拉夫": "datatft",
+  "妮蔻": "datatft",
+  "瑟提": "datatft",
+  "纳尔": "datatft",
+  "芸阿娜": "datatft",
+  "莉莉娅": "datatft",
+  "韦鲁斯": "datatft",
+  "伊泽瑞尔": "datatft",
+  "俄洛伊": "datatft",
+  "内瑟斯": "datatft",
+  "卡尔萨斯": "datatft",
+  "卡蜜尔": "datatft",
+  "卢锡安": "datatft",
+  "古拉加斯": "datatft",
+  "奇亚娜": "datatft",
+  "安妮": "datatft",
+  "崔丝塔娜": "datatft",
+  "拉克丝": "datatft",
+  "烈娜塔·戈拉斯克": "datatft",
+  "璐璐": "datatft",
+  "艾希": "datatft",
+  "莎弥拉": "datatft",
+  "贾克斯": "datatft",
+  "雷克顿": "datatft",
+  "伊芙琳": "datatft",
+  "佛耶戈": "datatft",
+  "加里奥": "datatft",
+  "卡莎": "datatft",
+  "奎桑提": "datatft",
+  "巴德": "datatft",
+  "布隆": "datatft",
+  "德莱文": "datatft",
+  "提伯斯": "datatft",
+  "斯维因": "datatft",
+  "玛尔扎哈": "datatft",
+  "艾克": "datatft",
+  "贝蕾亚": "datatft",
+  "赛娜": "datatft",
+  "辛德拉": "datatft",
+  "阿木木": "datatft",
+  "亚索": "datatft",
+  "凯尔": "datatft",
+  "孙悟空": "datatft",
+  "希瓦娜": "datatft",
+  "悠米": "datatft",
+  "扎克": "datatft",
+  "拉露恩": "datatft",
+  "格雷福斯": "datatft",
+  "梅尔": "datatft",
+  "永恩": "datatft",
+  "洛克": "datatft",
+  "盖伦": "dataj",
+  "蕾欧娜": "dataj",
+  "约里克": "dataj",
+  "萨勒芬妮": "dataj",
+  "崔斯特": "dataj",
+  "阿狸": "dataj",
+  "史密奇": "dataj",
+  "努努和威朗普": "dataj",
+  "金克丝": "dataj",
+  "奈德丽": "dataj",
+  "莫德凯撒": "dataj",
+  "芮尔": "dataj",
+  "格温": "dataj",
+  "泽丽": "dataj",
+  "蒙多医生": "dataj",
+  "厄斐琉斯": "dataj",
+  "阿萝拉": "dataj",
+  "洛": "dataj",
+  "薇恩": "dataj",
+  "霞": "dataj",
+  "提莫": "dataj",
+  "厄运小姐": "dataj",
+  "蔚": "dataj",
+  "娑娜": "dataj",
+  "李青": "dataj",
+  "迦娜": "dataj",
+  "弗拉基米尔": "dataj",
+  "阿卡丽(真实伤害)": "dataj",
+  "派克": "dataj",
+  "阿利斯塔": "dataj",
+  "锤石": "dataj",
+  "纳什男爵": "dataj",
+  "烬": "dataj",
+  "塔莉娅": "dataj",
+  "阿卡丽(K/DA)": "dataj"
+ },
+ "Hexes": [
+  {
+   "Name": "便携锻炉",
+   "Tier": "",
+   "Samples": 6806,
+   "AvgPlacement": 4.49,
+   "TopFourRate": 50.6,
+   "WinRate": 11.37,
+   "PlayRate": 0.59
+  },
+  {
+   "Name": "四喜临门",
+   "Tier": "",
+   "Samples": 5355,
+   "AvgPlacement": 4.91,
+   "TopFourRate": 41.9,
+   "WinRate": 9.82,
+   "PlayRate": 0.46
+  },
+  {
+   "Name": "大百宝袋",
+   "Tier": "",
+   "Samples": 5329,
+   "AvgPlacement": 4.3,
+   "TopFourRate": 53.57,
+   "WinRate": 12.93,
+   "PlayRate": 0.46
+  },
+  {
+   "Name": "扩展包++",
+   "Tier": "",
+   "Samples": 5002,
+   "AvgPlacement": 4.85,
+   "TopFourRate": 43.22,
+   "WinRate": 10.06,
+   "PlayRate": 0.43
+  },
+  {
+   "Name": "光明圣物",
+   "Tier": "",
+   "Samples": 4891,
+   "AvgPlacement": 4.4,
+   "TopFourRate": 52.38,
+   "WinRate": 10.82,
+   "PlayRate": 0.42
+  },
+  {
+   "Name": "专属定制",
+   "Tier": "",
+   "Samples": 4590,
+   "AvgPlacement": 4.51,
+   "TopFourRate": 49.67,
+   "WinRate": 11.7,
+   "PlayRate": 0.4
+  },
+  {
+   "Name": "获得28金币",
+   "Tier": "",
+   "Samples": 4577,
+   "AvgPlacement": 4.96,
+   "TopFourRate": 41.18,
+   "WinRate": 9.57,
+   "PlayRate": 0.4
+  },
+  {
+   "Name": "飞升",
+   "Tier": "",
+   "Samples": 4391,
+   "AvgPlacement": 4.04,
+   "TopFourRate": 58.23,
+   "WinRate": 16.62,
+   "PlayRate": 0.38
+  },
+  {
+   "Name": "闪若金鳞",
+   "Tier": "",
+   "Samples": 4306,
+   "AvgPlacement": 3.36,
+   "TopFourRate": 70.48,
+   "WinRate": 27.33,
+   "PlayRate": 0.37
+  },
+  {
+   "Name": "男爵幻域",
+   "Tier": "",
+   "Samples": 3355,
+   "AvgPlacement": 3.93,
+   "TopFourRate": 61.4,
+   "WinRate": 16.6,
+   "PlayRate": 0.29
+  },
+  {
+   "Name": "双城赢家",
+   "Tier": "",
+   "Samples": 2979,
+   "AvgPlacement": 4.54,
+   "TopFourRate": 49.48,
+   "WinRate": 11.95,
+   "PlayRate": 0.26
+  },
+  {
+   "Name": "反响",
+   "Tier": "",
+   "Samples": 2918,
+   "AvgPlacement": 4.42,
+   "TopFourRate": 52.19,
+   "WinRate": 10.35,
+   "PlayRate": 0.25
+  },
+  {
+   "Name": "嘀嘀街区",
+   "Tier": "",
+   "Samples": 2724,
+   "AvgPlacement": 4.3,
+   "TopFourRate": 54.59,
+   "WinRate": 14.57,
+   "PlayRate": 0.24
+  },
+  {
+   "Name": "投资+",
+   "Tier": "",
+   "Samples": 2689,
+   "AvgPlacement": 4.85,
+   "TopFourRate": 43.25,
+   "WinRate": 14.62,
+   "PlayRate": 0.23
+  },
+  {
+   "Name": "1个霸符，2个霸符",
+   "Tier": "",
+   "Samples": 2572,
+   "AvgPlacement": 4.44,
+   "TopFourRate": 50.78,
+   "WinRate": 13.92,
+   "PlayRate": 0.22
+  },
+  {
+   "Name": "黄金赌约++",
+   "Tier": "",
+   "Samples": 2516,
+   "AvgPlacement": 4.31,
+   "TopFourRate": 54.05,
+   "WinRate": 11.84,
+   "PlayRate": 0.22
+  },
+  {
+   "Name": "小小福袋",
+   "Tier": "",
+   "Samples": 2477,
+   "AvgPlacement": 4.4,
+   "TopFourRate": 51.92,
+   "WinRate": 12.47,
+   "PlayRate": 0.21
+  },
+  {
+   "Name": "嘀嘀街区加强版",
+   "Tier": "",
+   "Samples": 2466,
+   "AvgPlacement": 4.72,
+   "TopFourRate": 44.93,
+   "WinRate": 12.29,
+   "PlayRate": 0.21
+  },
+  {
+   "Name": "爆点 II",
+   "Tier": "",
+   "Samples": 2456,
+   "AvgPlacement": 4.12,
+   "TopFourRate": 58.67,
+   "WinRate": 14.82,
+   "PlayRate": 0.21
+  },
+  {
+   "Name": "贸易中心",
+   "Tier": "",
+   "Samples": 2444,
+   "AvgPlacement": 4.83,
+   "TopFourRate": 42.59,
+   "WinRate": 12.11,
+   "PlayRate": 0.21
+  },
+  {
+   "Name": "嘀个痛快！ I",
+   "Tier": "",
+   "Samples": 2423,
+   "AvgPlacement": 4.54,
+   "TopFourRate": 49.28,
+   "WinRate": 11.47,
+   "PlayRate": 0.21
+  },
+  {
+   "Name": "灵魂唤醒",
+   "Tier": "",
+   "Samples": 2411,
+   "AvgPlacement": 4.33,
+   "TopFourRate": 54.04,
+   "WinRate": 12.36,
+   "PlayRate": 0.21
+  },
+  {
+   "Name": "单身板甲",
+   "Tier": "",
+   "Samples": 2310,
+   "AvgPlacement": 4.47,
+   "TopFourRate": 50.35,
+   "WinRate": 10.43,
+   "PlayRate": 0.2
+  },
+  {
+   "Name": "杖之工匠",
+   "Tier": "",
+   "Samples": 2291,
+   "AvgPlacement": 4.28,
+   "TopFourRate": 53.25,
+   "WinRate": 14.75,
+   "PlayRate": 0.2
+  },
+  {
+   "Name": "混沌召唤",
+   "Tier": "",
+   "Samples": 2291,
+   "AvgPlacement": 4.54,
+   "TopFourRate": 48.89,
+   "WinRate": 13.84,
+   "PlayRate": 0.2
+  },
+  {
+   "Name": "闪若金鳞+",
+   "Tier": "",
+   "Samples": 2201,
+   "AvgPlacement": 4.01,
+   "TopFourRate": 58.47,
+   "WinRate": 19.54,
+   "PlayRate": 0.19
+  },
+  {
+   "Name": "厨神阿福",
+   "Tier": "",
+   "Samples": 2137,
+   "AvgPlacement": 4.61,
+   "TopFourRate": 46.79,
+   "WinRate": 13.43,
+   "PlayRate": 0.19
+  },
+  {
+   "Name": "潘朵拉的装备 III",
+   "Tier": "",
+   "Samples": 2083,
+   "AvgPlacement": 4.4,
+   "TopFourRate": 52.66,
+   "WinRate": 11.47,
+   "PlayRate": 0.18
+  },
+  {
+   "Name": "作弊码 II",
+   "Tier": "",
+   "Samples": 2068,
+   "AvgPlacement": 4.21,
+   "TopFourRate": 55.46,
+   "WinRate": 16.2,
+   "PlayRate": 0.18
+  },
+  {
+   "Name": "炽天使之拥",
+   "Tier": "",
+   "Samples": 2063,
+   "AvgPlacement": 4.44,
+   "TopFourRate": 51.24,
+   "WinRate": 12.75,
+   "PlayRate": 0.18
+  },
+  {
+   "Name": "一波带走俩",
+   "Tier": "",
+   "Samples": 2040,
+   "AvgPlacement": 4.59,
+   "TopFourRate": 48.28,
+   "WinRate": 12.3,
+   "PlayRate": 0.18
+  },
+  {
+   "Name": "锻造器套娃+",
+   "Tier": "",
+   "Samples": 2027,
+   "AvgPlacement": 4.61,
+   "TopFourRate": 47.76,
+   "WinRate": 10.06,
+   "PlayRate": 0.18
+  },
+  {
+   "Name": "双排",
+   "Tier": "",
+   "Samples": 2011,
+   "AvgPlacement": 4.53,
+   "TopFourRate": 48.83,
+   "WinRate": 11.83,
+   "PlayRate": 0.17
+  },
+  {
+   "Name": "英勇福袋++",
+   "Tier": "",
+   "Samples": 1974,
+   "AvgPlacement": 4.42,
+   "TopFourRate": 52.03,
+   "WinRate": 11.3,
+   "PlayRate": 0.17
+  },
+  {
+   "Name": "黄金赌约+",
+   "Tier": "",
+   "Samples": 1936,
+   "AvgPlacement": 4.31,
+   "TopFourRate": 54.39,
+   "WinRate": 11.57,
+   "PlayRate": 0.17
+  },
+  {
+   "Name": "魔法投掷",
+   "Tier": "",
+   "Samples": 1862,
+   "AvgPlacement": 4.41,
+   "TopFourRate": 52.04,
+   "WinRate": 12.35,
+   "PlayRate": 0.16
+  },
+  {
+   "Name": "浓缩咖啡",
+   "Tier": "",
+   "Samples": 1854,
+   "AvgPlacement": 4.41,
+   "TopFourRate": 51.24,
+   "WinRate": 12.35,
+   "PlayRate": 0.16
+  },
+  {
+   "Name": "棱彩门票",
+   "Tier": "",
+   "Samples": 1836,
+   "AvgPlacement": 4.72,
+   "TopFourRate": 46.08,
+   "WinRate": 10.4,
+   "PlayRate": 0.16
+  },
+  {
+   "Name": "部分飞升",
+   "Tier": "",
+   "Samples": 1795,
+   "AvgPlacement": 4.18,
+   "TopFourRate": 55.71,
+   "WinRate": 15.43,
+   "PlayRate": 0.16
+  },
+  {
+   "Name": "射手学徒",
+   "Tier": "",
+   "Samples": 1757,
+   "AvgPlacement": 4.37,
+   "TopFourRate": 50.54,
+   "WinRate": 13.26,
+   "PlayRate": 0.15
+  },
+  {
+   "Name": "存心失利",
+   "Tier": "",
+   "Samples": 1751,
+   "AvgPlacement": 4.31,
+   "TopFourRate": 53.68,
+   "WinRate": 14.45,
+   "PlayRate": 0.15
+  },
+  {
+   "Name": "别再错过",
+   "Tier": "",
+   "Samples": 1743,
+   "AvgPlacement": 4.47,
+   "TopFourRate": 50.83,
+   "WinRate": 13.48,
+   "PlayRate": 0.15
+  },
+  {
+   "Name": "顶尖构筑",
+   "Tier": "",
+   "Samples": 1730,
+   "AvgPlacement": 4.3,
+   "TopFourRate": 52.14,
+   "WinRate": 19.36,
+   "PlayRate": 0.15
+  },
+  {
+   "Name": "金鳞精粹",
+   "Tier": "",
+   "Samples": 1729,
+   "AvgPlacement": 3.47,
+   "TopFourRate": 68.94,
+   "WinRate": 22.33,
+   "PlayRate": 0.15
+  },
+  {
+   "Name": "法师学徒",
+   "Tier": "",
+   "Samples": 1705,
+   "AvgPlacement": 4.37,
+   "TopFourRate": 52.26,
+   "WinRate": 13.02,
+   "PlayRate": 0.15
+  },
+  {
+   "Name": "金字塔骗局，等级2",
+   "Tier": "",
+   "Samples": 1702,
+   "AvgPlacement": 4.36,
+   "TopFourRate": 52.7,
+   "WinRate": 12.1,
+   "PlayRate": 0.15
+  },
+  {
+   "Name": "8级嘀干的传说",
+   "Tier": "",
+   "Samples": 1694,
+   "AvgPlacement": 4.5,
+   "TopFourRate": 49.35,
+   "WinRate": 13.28,
+   "PlayRate": 0.15
+  },
+  {
+   "Name": "甜点",
+   "Tier": "",
+   "Samples": 1677,
+   "AvgPlacement": 4.65,
+   "TopFourRate": 45.62,
+   "WinRate": 9.66,
+   "PlayRate": 0.15
+  },
+  {
+   "Name": "法杖溢流",
+   "Tier": "",
+   "Samples": 1672,
+   "AvgPlacement": 4.42,
+   "TopFourRate": 50.9,
+   "WinRate": 11.06,
+   "PlayRate": 0.14
+  },
+  {
+   "Name": "锻造器套娃",
+   "Tier": "",
+   "Samples": 1654,
+   "AvgPlacement": 4.51,
+   "TopFourRate": 50.79,
+   "WinRate": 10.94,
+   "PlayRate": 0.14
+  },
+  {
+   "Name": "承诺之护",
+   "Tier": "",
+   "Samples": 1635,
+   "AvgPlacement": 4.28,
+   "TopFourRate": 54.25,
+   "WinRate": 13.88,
+   "PlayRate": 0.14
+  },
+  {
+   "Name": "金字塔骗局，等级3",
+   "Tier": "",
+   "Samples": 1618,
+   "AvgPlacement": 4.37,
+   "TopFourRate": 51.67,
+   "WinRate": 12.3,
+   "PlayRate": 0.14
+  },
+  {
+   "Name": "带之工匠 II",
+   "Tier": "",
+   "Samples": 1595,
+   "AvgPlacement": 4.43,
+   "TopFourRate": 53.48,
+   "WinRate": 10.09,
+   "PlayRate": 0.14
+  },
+  {
+   "Name": "救赎盔甲",
+   "Tier": "",
+   "Samples": 1579,
+   "AvgPlacement": 4.6,
+   "TopFourRate": 46.8,
+   "WinRate": 9.94,
+   "PlayRate": 0.14
+  },
+  {
+   "Name": "作弊码",
+   "Tier": "",
+   "Samples": 1562,
+   "AvgPlacement": 4.17,
+   "TopFourRate": 55.44,
+   "WinRate": 18.5,
+   "PlayRate": 0.14
+  },
+  {
+   "Name": "盲盒 II",
+   "Tier": "",
+   "Samples": 1546,
+   "AvgPlacement": 4.64,
+   "TopFourRate": 46.44,
+   "WinRate": 13,
+   "PlayRate": 0.13
+  },
+  {
+   "Name": "摇钱树",
+   "Tier": "",
+   "Samples": 1544,
+   "AvgPlacement": 4.86,
+   "TopFourRate": 42.75,
+   "WinRate": 15.67,
+   "PlayRate": 0.13
+  },
+  {
+   "Name": "蘑菇大礼包 II",
+   "Tier": "",
+   "Samples": 1524,
+   "AvgPlacement": 4.54,
+   "TopFourRate": 48.82,
+   "WinRate": 9.38,
+   "PlayRate": 0.13
+  },
+  {
+   "Name": "团队建设",
+   "Tier": "",
+   "Samples": 1519,
+   "AvgPlacement": 4.81,
+   "TopFourRate": 45.03,
+   "WinRate": 9.41,
+   "PlayRate": 0.13
+  },
+  {
+   "Name": "版税",
+   "Tier": "",
+   "Samples": 1514,
+   "AvgPlacement": 4.63,
+   "TopFourRate": 47.03,
+   "WinRate": 13.61,
+   "PlayRate": 0.13
+  },
+  {
+   "Name": "千刀万剐",
+   "Tier": "",
+   "Samples": 1503,
+   "AvgPlacement": 4.21,
+   "TopFourRate": 57.22,
+   "WinRate": 13.37,
+   "PlayRate": 0.13
+  },
+  {
+   "Name": "盗宗逆徒",
+   "Tier": "",
+   "Samples": 1501,
+   "AvgPlacement": 4.67,
+   "TopFourRate": 47.9,
+   "WinRate": 9.79,
+   "PlayRate": 0.13
+  },
+  {
+   "Name": "暴击符文+",
+   "Tier": "",
+   "Samples": 1486,
+   "AvgPlacement": 4.62,
+   "TopFourRate": 47.31,
+   "WinRate": 11.71,
+   "PlayRate": 0.13
+  },
+  {
+   "Name": "腰带溢流",
+   "Tier": "",
+   "Samples": 1472,
+   "AvgPlacement": 4.6,
+   "TopFourRate": 47.55,
+   "WinRate": 10.19,
+   "PlayRate": 0.13
+  },
+  {
+   "Name": "潘朵拉的装备 I",
+   "Tier": "",
+   "Samples": 1468,
+   "AvgPlacement": 4.45,
+   "TopFourRate": 51.98,
+   "WinRate": 11.78,
+   "PlayRate": 0.13
+  },
+  {
+   "Name": "打捞桶+",
+   "Tier": "",
+   "Samples": 1456,
+   "AvgPlacement": 4.41,
+   "TopFourRate": 52.75,
+   "WinRate": 11.4,
+   "PlayRate": 0.13
+  },
+  {
+   "Name": "珠光莲花 I",
+   "Tier": "",
+   "Samples": 1442,
+   "AvgPlacement": 4.26,
+   "TopFourRate": 53.95,
+   "WinRate": 14.42,
+   "PlayRate": 0.12
+  },
+  {
+   "Name": "投资++",
+   "Tier": "",
+   "Samples": 1438,
+   "AvgPlacement": 4.82,
+   "TopFourRate": 43.18,
+   "WinRate": 13.35,
+   "PlayRate": 0.12
+  },
+  {
+   "Name": "剑之工匠",
+   "Tier": "",
+   "Samples": 1412,
+   "AvgPlacement": 4.3,
+   "TopFourRate": 54.32,
+   "WinRate": 10.98,
+   "PlayRate": 0.12
+  },
+  {
+   "Name": "轻量魔法投掷",
+   "Tier": "",
+   "Samples": 1397,
+   "AvgPlacement": 4.44,
+   "TopFourRate": 50.61,
+   "WinRate": 12.53,
+   "PlayRate": 0.12
+  },
+  {
+   "Name": "坦克学徒",
+   "Tier": "",
+   "Samples": 1395,
+   "AvgPlacement": 4.48,
+   "TopFourRate": 50.97,
+   "WinRate": 10.54,
+   "PlayRate": 0.12
+  },
+  {
+   "Name": "手气不错",
+   "Tier": "",
+   "Samples": 1388,
+   "AvgPlacement": 4.69,
+   "TopFourRate": 46.76,
+   "WinRate": 10.88,
+   "PlayRate": 0.12
+  },
+  {
+   "Name": "战士学徒",
+   "Tier": "",
+   "Samples": 1351,
+   "AvgPlacement": 4.43,
+   "TopFourRate": 52.26,
+   "WinRate": 10.81,
+   "PlayRate": 0.12
+  },
+  {
+   "Name": "获得21金币",
+   "Tier": "",
+   "Samples": 1335,
+   "AvgPlacement": 4.81,
+   "TopFourRate": 44.87,
+   "WinRate": 8.76,
+   "PlayRate": 0.12
+  },
+  {
+   "Name": "升级咯！",
+   "Tier": "",
+   "Samples": 1326,
+   "AvgPlacement": 4.62,
+   "TopFourRate": 47.44,
+   "WinRate": 23.91,
+   "PlayRate": 0.11
+  },
+  {
+   "Name": "新纪元",
+   "Tier": "",
+   "Samples": 1312,
+   "AvgPlacement": 4.4,
+   "TopFourRate": 52.13,
+   "WinRate": 12.35,
+   "PlayRate": 0.11
+  },
+  {
+   "Name": "科学狂人",
+   "Tier": "",
+   "Samples": 1303,
+   "AvgPlacement": 4.21,
+   "TopFourRate": 55.87,
+   "WinRate": 13.58,
+   "PlayRate": 0.11
+  },
+  {
+   "Name": "弈子配送+",
+   "Tier": "",
+   "Samples": 1275,
+   "AvgPlacement": 4.73,
+   "TopFourRate": 45.1,
+   "WinRate": 12,
+   "PlayRate": 0.11
+  },
+  {
+   "Name": "悬枪济世",
+   "Tier": "",
+   "Samples": 1256,
+   "AvgPlacement": 4.67,
+   "TopFourRate": 47.05,
+   "WinRate": 10.11,
+   "PlayRate": 0.11
+  },
+  {
+   "Name": "冲进舞池",
+   "Tier": "",
+   "Samples": 1234,
+   "AvgPlacement": 3.85,
+   "TopFourRate": 62.07,
+   "WinRate": 20.18,
+   "PlayRate": 0.11
+  },
+  {
+   "Name": "休眠锻炉",
+   "Tier": "",
+   "Samples": 1203,
+   "AvgPlacement": 4.52,
+   "TopFourRate": 49.13,
+   "WinRate": 13.05,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "幸运手套+",
+   "Tier": "",
+   "Samples": 1195,
+   "AvgPlacement": 4.64,
+   "TopFourRate": 49.87,
+   "WinRate": 8.12,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "扩展包+",
+   "Tier": "",
+   "Samples": 1186,
+   "AvgPlacement": 4.81,
+   "TopFourRate": 44.44,
+   "WinRate": 10.37,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "大买特买",
+   "Tier": "",
+   "Samples": 1180,
+   "AvgPlacement": 4.26,
+   "TopFourRate": 54.92,
+   "WinRate": 15.68,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "高级贷款+",
+   "Tier": "",
+   "Samples": 1180,
+   "AvgPlacement": 4.58,
+   "TopFourRate": 48.98,
+   "WinRate": 10.85,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "大剑溢流",
+   "Tier": "",
+   "Samples": 1174,
+   "AvgPlacement": 4.31,
+   "TopFourRate": 54.09,
+   "WinRate": 9.45,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "兰顿之兆",
+   "Tier": "",
+   "Samples": 1161,
+   "AvgPlacement": 4.05,
+   "TopFourRate": 59.09,
+   "WinRate": 14.56,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "贪财+",
+   "Tier": "",
+   "Samples": 1154,
+   "AvgPlacement": 4.84,
+   "TopFourRate": 42.98,
+   "WinRate": 9.79,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "黄金命运",
+   "Tier": "",
+   "Samples": 1144,
+   "AvgPlacement": 4.71,
+   "TopFourRate": 46.59,
+   "WinRate": 11.36,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "战时补给：反曲之弓",
+   "Tier": "",
+   "Samples": 1142,
+   "AvgPlacement": 4.25,
+   "TopFourRate": 55.87,
+   "WinRate": 13.4,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "英勇福袋+",
+   "Tier": "",
+   "Samples": 1137,
+   "AvgPlacement": 4.75,
+   "TopFourRate": 45.91,
+   "WinRate": 8.71,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "黄金命运+",
+   "Tier": "",
+   "Samples": 1136,
+   "AvgPlacement": 4.63,
+   "TopFourRate": 46.92,
+   "WinRate": 11.09,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "强化之能量",
+   "Tier": "",
+   "Samples": 1104,
+   "AvgPlacement": 4.86,
+   "TopFourRate": 42.66,
+   "WinRate": 11.14,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "耐心是一种美德",
+   "Tier": "",
+   "Samples": 1097,
+   "AvgPlacement": 4.07,
+   "TopFourRate": 57.25,
+   "WinRate": 16.59,
+   "PlayRate": 0.1
+  },
+  {
+   "Name": "棱彩命运+",
+   "Tier": "",
+   "Samples": 1092,
+   "AvgPlacement": 4.62,
+   "TopFourRate": 46.89,
+   "WinRate": 12.55,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "时间跳跃",
+   "Tier": "",
+   "Samples": 1077,
+   "AvgPlacement": 4.5,
+   "TopFourRate": 50.23,
+   "WinRate": 9.84,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "基克的先驱",
+   "Tier": "",
+   "Samples": 1055,
+   "AvgPlacement": 4.49,
+   "TopFourRate": 50.33,
+   "WinRate": 13.08,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "潘朵拉的装备 II",
+   "Tier": "",
+   "Samples": 1042,
+   "AvgPlacement": 4.59,
+   "TopFourRate": 48.85,
+   "WinRate": 8.16,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "阿福的百宝袋",
+   "Tier": "",
+   "Samples": 1036,
+   "AvgPlacement": 4.39,
+   "TopFourRate": 52.12,
+   "WinRate": 11.58,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "认知过载",
+   "Tier": "",
+   "Samples": 1030,
+   "AvgPlacement": 4.59,
+   "TopFourRate": 47.96,
+   "WinRate": 11.65,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "玻璃大炮 II",
+   "Tier": "",
+   "Samples": 1006,
+   "AvgPlacement": 4.15,
+   "TopFourRate": 56.76,
+   "WinRate": 14.91,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "纷乱头脑",
+   "Tier": "",
+   "Samples": 1006,
+   "AvgPlacement": 4.68,
+   "TopFourRate": 44.63,
+   "WinRate": 13.32,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "四分之四拍",
+   "Tier": "",
+   "Samples": 993,
+   "AvgPlacement": 4.58,
+   "TopFourRate": 49.14,
+   "WinRate": 10.27,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "新纪元+",
+   "Tier": "",
+   "Samples": 992,
+   "AvgPlacement": 4.66,
+   "TopFourRate": 46.98,
+   "WinRate": 14.31,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "黄金赌约",
+   "Tier": "",
+   "Samples": 990,
+   "AvgPlacement": 4.63,
+   "TopFourRate": 47.17,
+   "WinRate": 7.07,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "弑君突刺",
+   "Tier": "",
+   "Samples": 990,
+   "AvgPlacement": 4.65,
+   "TopFourRate": 46.67,
+   "WinRate": 16.67,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "蘑菇大礼包",
+   "Tier": "",
+   "Samples": 986,
+   "AvgPlacement": 4.69,
+   "TopFourRate": 46.96,
+   "WinRate": 9.23,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "爆点 I",
+   "Tier": "",
+   "Samples": 984,
+   "AvgPlacement": 3.92,
+   "TopFourRate": 60.57,
+   "WinRate": 18.29,
+   "PlayRate": 0.09
+  },
+  {
+   "Name": "物尽其用+",
+   "Tier": "",
+   "Samples": 971,
+   "AvgPlacement": 4.47,
+   "TopFourRate": 49.33,
+   "WinRate": 14.42,
+   "PlayRate": 0.08
+  },
+  {
+   "Name": "资本利得 II",
+   "Tier": "",
+   "Samples": 968,
+   "AvgPlacement": 4.48,
+   "TopFourRate": 51.55,
+   "WinRate": 12.09,
+   "PlayRate": 0.08
+  },
+  {
+   "Name": "英勇福袋",
+   "Tier": "",
+   "Samples": 945,
+   "AvgPlacement": 4.76,
+   "TopFourRate": 46.67,
+   "WinRate": 7.51,
+   "PlayRate": 0.08
+  },
+  {
+   "Name": "耐心学习",
+   "Tier": "",
+   "Samples": 944,
+   "AvgPlacement": 4.85,
+   "TopFourRate": 43.75,
+   "WinRate": 10.49,
+   "PlayRate": 0.08
+  },
+  {
+   "Name": "知识下载 II",
+   "Tier": "",
+   "Samples": 939,
+   "AvgPlacement": 4.58,
+   "TopFourRate": 48.78,
+   "WinRate": 14.38,
+   "PlayRate": 0.08
+  },
+  {
+   "Name": "潘朵拉的装备 II++",
+   "Tier": "",
+   "Samples": 937,
+   "AvgPlacement": 4.44,
+   "TopFourRate": 51.76,
+   "WinRate": 11.31,
+   "PlayRate": 0.08
+  },
+  {
+   "Name": "活体锻炉",
+   "Tier": "",
+   "Samples": 925,
+   "AvgPlacement": 4.88,
+   "TopFourRate": 44,
+   "WinRate": 8.65,
+   "PlayRate": 0.08
+  },
+  {
+   "Name": "潘朵拉的装备 II+",
+   "Tier": "",
+   "Samples": 920,
+   "AvgPlacement": 4.27,
+   "TopFourRate": 54.57,
+   "WinRate": 14.13,
+   "PlayRate": 0.08
+  },
+  {
+   "Name": "资本利得 I",
+   "Tier": "",
+   "Samples": 900,
+   "AvgPlacement": 4.01,
+   "TopFourRate": 57.33,
+   "WinRate": 18,
+   "PlayRate": 0.08
+  },
+  {
+   "Name": "珠光莲花 II",
+   "Tier": "",
+   "Samples": 889,
+   "AvgPlacement": 4.28,
+   "TopFourRate": 53.66,
+   "WinRate": 14.4,
+   "PlayRate": 0.08
+  },
+  {
+   "Name": "夜空正被点亮",
+   "Tier": "",
+   "Samples": 871,
+   "AvgPlacement": 4.05,
+   "TopFourRate": 60.39,
+   "WinRate": 9.87,
+   "PlayRate": 0.08
+  },
+  {
+   "Name": "可大可小",
+   "Tier": "",
+   "Samples": 840,
+   "AvgPlacement": 4.22,
+   "TopFourRate": 55.83,
+   "WinRate": 12.38,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "纵深 II",
+   "Tier": "",
+   "Samples": 837,
+   "AvgPlacement": 4.38,
+   "TopFourRate": 52.69,
+   "WinRate": 13.14,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "大而有力",
+   "Tier": "",
+   "Samples": 836,
+   "AvgPlacement": 4.5,
+   "TopFourRate": 50.48,
+   "WinRate": 11.96,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "兹若特传送门",
+   "Tier": "",
+   "Samples": 834,
+   "AvgPlacement": 4.75,
+   "TopFourRate": 45.56,
+   "WinRate": 8.75,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "白银命运",
+   "Tier": "",
+   "Samples": 829,
+   "AvgPlacement": 4.3,
+   "TopFourRate": 54.04,
+   "WinRate": 13.63,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "源计划上行链路",
+   "Tier": "",
+   "Samples": 828,
+   "AvgPlacement": 4.23,
+   "TopFourRate": 55.43,
+   "WinRate": 14.73,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "金色炊具",
+   "Tier": "",
+   "Samples": 813,
+   "AvgPlacement": 4.64,
+   "TopFourRate": 47.97,
+   "WinRate": 14.15,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "能量圣杯",
+   "Tier": "",
+   "Samples": 811,
+   "AvgPlacement": 4.44,
+   "TopFourRate": 50.8,
+   "WinRate": 15.17,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "四分之三拍",
+   "Tier": "",
+   "Samples": 810,
+   "AvgPlacement": 4.35,
+   "TopFourRate": 52.22,
+   "WinRate": 12.84,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "意料之中的意外",
+   "Tier": "",
+   "Samples": 807,
+   "AvgPlacement": 4.55,
+   "TopFourRate": 49.69,
+   "WinRate": 7.93,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "物尽其用",
+   "Tier": "",
+   "Samples": 803,
+   "AvgPlacement": 4.78,
+   "TopFourRate": 44.58,
+   "WinRate": 10.34,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "声浪高涨，心跳合拍！",
+   "Tier": "",
+   "Samples": 800,
+   "AvgPlacement": 4.61,
+   "TopFourRate": 48.75,
+   "WinRate": 7.25,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "更要命的战刃",
+   "Tier": "",
+   "Samples": 780,
+   "AvgPlacement": 3.89,
+   "TopFourRate": 60.64,
+   "WinRate": 22.05,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "盲盒",
+   "Tier": "",
+   "Samples": 768,
+   "AvgPlacement": 4.84,
+   "TopFourRate": 42.45,
+   "WinRate": 9.77,
+   "PlayRate": 0.07
+  },
+  {
+   "Name": "治疗法球 II",
+   "Tier": "",
+   "Samples": 742,
+   "AvgPlacement": 4.77,
+   "TopFourRate": 44.88,
+   "WinRate": 7.82,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "白银命运+",
+   "Tier": "",
+   "Samples": 739,
+   "AvgPlacement": 4.53,
+   "TopFourRate": 49.8,
+   "WinRate": 13.53,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "三相庇护",
+   "Tier": "",
+   "Samples": 731,
+   "AvgPlacement": 4.6,
+   "TopFourRate": 48.97,
+   "WinRate": 9.44,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "黑铁资产",
+   "Tier": "",
+   "Samples": 730,
+   "AvgPlacement": 4.66,
+   "TopFourRate": 46.99,
+   "WinRate": 10.41,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "连败连胜才能连鸡",
+   "Tier": "",
+   "Samples": 716,
+   "AvgPlacement": 4.59,
+   "TopFourRate": 50,
+   "WinRate": 12.85,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "源计划植入",
+   "Tier": "",
+   "Samples": 712,
+   "AvgPlacement": 4.23,
+   "TopFourRate": 56.32,
+   "WinRate": 14.19,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "贪财",
+   "Tier": "",
+   "Samples": 705,
+   "AvgPlacement": 4.79,
+   "TopFourRate": 45.82,
+   "WinRate": 8.94,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "弈子配送",
+   "Tier": "",
+   "Samples": 697,
+   "AvgPlacement": 4.36,
+   "TopFourRate": 54.23,
+   "WinRate": 11.33,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "坚守防线",
+   "Tier": "",
+   "Samples": 688,
+   "AvgPlacement": 4.3,
+   "TopFourRate": 52.33,
+   "WinRate": 16.57,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "高级贷款",
+   "Tier": "",
+   "Samples": 681,
+   "AvgPlacement": 4.59,
+   "TopFourRate": 47.72,
+   "WinRate": 9.4,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "战时补给：暴风大剑",
+   "Tier": "",
+   "Samples": 678,
+   "AvgPlacement": 4.23,
+   "TopFourRate": 57.67,
+   "WinRate": 12.83,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "不侦察，不变阵",
+   "Tier": "",
+   "Samples": 671,
+   "AvgPlacement": 4.2,
+   "TopFourRate": 54.25,
+   "WinRate": 23.7,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "作弊码 III",
+   "Tier": "",
+   "Samples": 664,
+   "AvgPlacement": 4.43,
+   "TopFourRate": 51.66,
+   "WinRate": 11.75,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "蔓延之根",
+   "Tier": "",
+   "Samples": 664,
+   "AvgPlacement": 4.96,
+   "TopFourRate": 41.57,
+   "WinRate": 10.24,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "秘法帮派",
+   "Tier": "",
+   "Samples": 656,
+   "AvgPlacement": 4.28,
+   "TopFourRate": 53.96,
+   "WinRate": 13.87,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "刷新.exe",
+   "Tier": "",
+   "Samples": 653,
+   "AvgPlacement": 5.17,
+   "TopFourRate": 35.38,
+   "WinRate": 11.33,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "是我，宝贝！",
+   "Tier": "",
+   "Samples": 652,
+   "AvgPlacement": 4.42,
+   "TopFourRate": 51.38,
+   "WinRate": 13.5,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "上进心",
+   "Tier": "",
+   "Samples": 650,
+   "AvgPlacement": 4.65,
+   "TopFourRate": 46.15,
+   "WinRate": 19.38,
+   "PlayRate": 0.06
+  },
+  {
+   "Name": "成吨的属性！",
+   "Tier": "",
+   "Samples": 632,
+   "AvgPlacement": 4.31,
+   "TopFourRate": 53.64,
+   "WinRate": 12.82,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "珍藏财宝III",
+   "Tier": "",
+   "Samples": 631,
+   "AvgPlacement": 4.07,
+   "TopFourRate": 58.95,
+   "WinRate": 8.87,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "弈子空投",
+   "Tier": "",
+   "Samples": 631,
+   "AvgPlacement": 4.81,
+   "TopFourRate": 43.58,
+   "WinRate": 8.87,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "战斗机编队 II",
+   "Tier": "",
+   "Samples": 629,
+   "AvgPlacement": 4.76,
+   "TopFourRate": 47.22,
+   "WinRate": 7.63,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "战时补给：巨人腰带",
+   "Tier": "",
+   "Samples": 624,
+   "AvgPlacement": 4.35,
+   "TopFourRate": 53.21,
+   "WinRate": 11.86,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "纵深 III",
+   "Tier": "",
+   "Samples": 616,
+   "AvgPlacement": 4.48,
+   "TopFourRate": 49.51,
+   "WinRate": 13.31,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "他是电 他是光",
+   "Tier": "",
+   "Samples": 613,
+   "AvgPlacement": 4.95,
+   "TopFourRate": 42.09,
+   "WinRate": 9.46,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "前线地基",
+   "Tier": "",
+   "Samples": 602,
+   "AvgPlacement": 4.82,
+   "TopFourRate": 45.68,
+   "WinRate": 7.81,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "花到上头",
+   "Tier": "",
+   "Samples": 594,
+   "AvgPlacement": 4.62,
+   "TopFourRate": 48.65,
+   "WinRate": 8.08,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "纺织魔法",
+   "Tier": "",
+   "Samples": 585,
+   "AvgPlacement": 4.69,
+   "TopFourRate": 46.67,
+   "WinRate": 8.38,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "扩展包",
+   "Tier": "",
+   "Samples": 583,
+   "AvgPlacement": 5.12,
+   "TopFourRate": 37.74,
+   "WinRate": 7.03,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "泪流成河",
+   "Tier": "",
+   "Samples": 576,
+   "AvgPlacement": 4.76,
+   "TopFourRate": 46.18,
+   "WinRate": 11.11,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "金字塔骗局",
+   "Tier": "",
+   "Samples": 565,
+   "AvgPlacement": 4.9,
+   "TopFourRate": 40.35,
+   "WinRate": 16.64,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "装备百宝袋 I",
+   "Tier": "",
+   "Samples": 563,
+   "AvgPlacement": 4.39,
+   "TopFourRate": 52.4,
+   "WinRate": 9.06,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "打捞桶",
+   "Tier": "",
+   "Samples": 554,
+   "AvgPlacement": 4.45,
+   "TopFourRate": 51.08,
+   "WinRate": 9.21,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "各绽异彩，光芒万丈",
+   "Tier": "",
+   "Samples": 544,
+   "AvgPlacement": 4.66,
+   "TopFourRate": 47.61,
+   "WinRate": 6.8,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "皮纳塔",
+   "Tier": "",
+   "Samples": 536,
+   "AvgPlacement": 4.66,
+   "TopFourRate": 45.9,
+   "WinRate": 13.62,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "游神的眷顾",
+   "Tier": "",
+   "Samples": 527,
+   "AvgPlacement": 4.34,
+   "TopFourRate": 53.13,
+   "WinRate": 11.76,
+   "PlayRate": 0.05
+  },
+  {
+   "Name": "交给运气",
+   "Tier": "",
+   "Samples": 517,
+   "AvgPlacement": 4.2,
+   "TopFourRate": 56.09,
+   "WinRate": 12.38,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "棱彩命运",
+   "Tier": "",
+   "Samples": 512,
+   "AvgPlacement": 5.04,
+   "TopFourRate": 39.26,
+   "WinRate": 8.98,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "应急护盾",
+   "Tier": "",
+   "Samples": 508,
+   "AvgPlacement": 4.26,
+   "TopFourRate": 52.95,
+   "WinRate": 15.75,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "金字塔骗局，等级4",
+   "Tier": "",
+   "Samples": 503,
+   "AvgPlacement": 4.21,
+   "TopFourRate": 57.26,
+   "WinRate": 12.72,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "砍价高手",
+   "Tier": "",
+   "Samples": 503,
+   "AvgPlacement": 4.8,
+   "TopFourRate": 46.72,
+   "WinRate": 9.94,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "锅铲厨房",
+   "Tier": "",
+   "Samples": 496,
+   "AvgPlacement": 4.99,
+   "TopFourRate": 39.52,
+   "WinRate": 6.65,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "克隆",
+   "Tier": "",
+   "Samples": 491,
+   "AvgPlacement": 4.39,
+   "TopFourRate": 53.16,
+   "WinRate": 11.61,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "蔓延之根+",
+   "Tier": "",
+   "Samples": 490,
+   "AvgPlacement": 4.85,
+   "TopFourRate": 43.27,
+   "WinRate": 12.65,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "神力天铸",
+   "Tier": "",
+   "Samples": 489,
+   "AvgPlacement": 4.76,
+   "TopFourRate": 44.99,
+   "WinRate": 9.61,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "星界赐福 II",
+   "Tier": "",
+   "Samples": 487,
+   "AvgPlacement": 4.37,
+   "TopFourRate": 52.77,
+   "WinRate": 13.96,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "武者之心，灭而后生",
+   "Tier": "",
+   "Samples": 485,
+   "AvgPlacement": 4.04,
+   "TopFourRate": 57.32,
+   "WinRate": 15.88,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "重聚演出 II",
+   "Tier": "",
+   "Samples": 477,
+   "AvgPlacement": 5.06,
+   "TopFourRate": 38.36,
+   "WinRate": 7.55,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "博弈开启",
+   "Tier": "",
+   "Samples": 467,
+   "AvgPlacement": 4.81,
+   "TopFourRate": 42.61,
+   "WinRate": 10.28,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "心之钢",
+   "Tier": "",
+   "Samples": 460,
+   "AvgPlacement": 4.94,
+   "TopFourRate": 39.35,
+   "WinRate": 7.61,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "挑个好伙计！",
+   "Tier": "",
+   "Samples": 440,
+   "AvgPlacement": 4.86,
+   "TopFourRate": 43.41,
+   "WinRate": 7.5,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "银汤匙",
+   "Tier": "",
+   "Samples": 439,
+   "AvgPlacement": 4.58,
+   "TopFourRate": 48.06,
+   "WinRate": 11.16,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "核心位的觉悟",
+   "Tier": "",
+   "Samples": 433,
+   "AvgPlacement": 4.29,
+   "TopFourRate": 53.58,
+   "WinRate": 15.01,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "拥抱 II",
+   "Tier": "",
+   "Samples": 432,
+   "AvgPlacement": 4.33,
+   "TopFourRate": 53.94,
+   "WinRate": 14.12,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "世界巡演",
+   "Tier": "",
+   "Samples": 426,
+   "AvgPlacement": 4.19,
+   "TopFourRate": 55.4,
+   "WinRate": 16.9,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "纹章树",
+   "Tier": "",
+   "Samples": 425,
+   "AvgPlacement": 4.96,
+   "TopFourRate": 39.76,
+   "WinRate": 7.76,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "手气不错+",
+   "Tier": "",
+   "Samples": 418,
+   "AvgPlacement": 4.59,
+   "TopFourRate": 47.85,
+   "WinRate": 11.24,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "小分队",
+   "Tier": "",
+   "Samples": 415,
+   "AvgPlacement": 4.54,
+   "TopFourRate": 50.36,
+   "WinRate": 9.4,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "志存高远",
+   "Tier": "",
+   "Samples": 407,
+   "AvgPlacement": 4.1,
+   "TopFourRate": 57.99,
+   "WinRate": 17.2,
+   "PlayRate": 0.04
+  },
+  {
+   "Name": "不拘一格",
+   "Tier": "",
+   "Samples": 404,
+   "AvgPlacement": 4.86,
+   "TopFourRate": 44.55,
+   "WinRate": 9.41,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "挖角",
+   "Tier": "",
+   "Samples": 403,
+   "AvgPlacement": 4.71,
+   "TopFourRate": 44.67,
+   "WinRate": 14.89,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "更要命的帽子",
+   "Tier": "",
+   "Samples": 394,
+   "AvgPlacement": 4.91,
+   "TopFourRate": 43.65,
+   "WinRate": 8.63,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "弈子配送++",
+   "Tier": "",
+   "Samples": 388,
+   "AvgPlacement": 4.46,
+   "TopFourRate": 50.77,
+   "WinRate": 14.18,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "节外生枝",
+   "Tier": "",
+   "Samples": 386,
+   "AvgPlacement": 5,
+   "TopFourRate": 41.71,
+   "WinRate": 7.77,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "奇异二重奏 III",
+   "Tier": "",
+   "Samples": 383,
+   "AvgPlacement": 4.86,
+   "TopFourRate": 42.56,
+   "WinRate": 9.4,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "风暴聚集",
+   "Tier": "",
+   "Samples": 376,
+   "AvgPlacement": 4.73,
+   "TopFourRate": 44.68,
+   "WinRate": 9.04,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "节外生枝+",
+   "Tier": "",
+   "Samples": 372,
+   "AvgPlacement": 4.76,
+   "TopFourRate": 44.09,
+   "WinRate": 9.95,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "后排蓝图",
+   "Tier": "",
+   "Samples": 370,
+   "AvgPlacement": 5.16,
+   "TopFourRate": 36.22,
+   "WinRate": 5.95,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "金霖龙",
+   "Tier": "",
+   "Samples": 369,
+   "AvgPlacement": 4.64,
+   "TopFourRate": 45.8,
+   "WinRate": 14.91,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "一，二，三",
+   "Tier": "",
+   "Samples": 367,
+   "AvgPlacement": 4.93,
+   "TopFourRate": 40.87,
+   "WinRate": 8.99,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "征战之路",
+   "Tier": "",
+   "Samples": 362,
+   "AvgPlacement": 5,
+   "TopFourRate": 39.5,
+   "WinRate": 13.54,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "星界赐福 III",
+   "Tier": "",
+   "Samples": 359,
+   "AvgPlacement": 4.78,
+   "TopFourRate": 45.4,
+   "WinRate": 10.03,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "奇异二重奏 II",
+   "Tier": "",
+   "Samples": 354,
+   "AvgPlacement": 4.66,
+   "TopFourRate": 47.46,
+   "WinRate": 8.76,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "后期专家",
+   "Tier": "",
+   "Samples": 352,
+   "AvgPlacement": 4.53,
+   "TopFourRate": 49.43,
+   "WinRate": 23.01,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "玻璃大炮 I",
+   "Tier": "",
+   "Samples": 342,
+   "AvgPlacement": 4.43,
+   "TopFourRate": 52.92,
+   "WinRate": 14.62,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "四之力",
+   "Tier": "",
+   "Samples": 337,
+   "AvgPlacement": 5.12,
+   "TopFourRate": 38.28,
+   "WinRate": 8.61,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "战斗机编队",
+   "Tier": "",
+   "Samples": 334,
+   "AvgPlacement": 4.53,
+   "TopFourRate": 50,
+   "WinRate": 10.48,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "奢侈品订购",
+   "Tier": "",
+   "Samples": 334,
+   "AvgPlacement": 5.13,
+   "TopFourRate": 38.02,
+   "WinRate": 15.87,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "潘朵拉的备战席",
+   "Tier": "",
+   "Samples": 321,
+   "AvgPlacement": 5.11,
+   "TopFourRate": 38.94,
+   "WinRate": 8.1,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "战时补给：女神之泪",
+   "Tier": "",
+   "Samples": 320,
+   "AvgPlacement": 4.63,
+   "TopFourRate": 46.88,
+   "WinRate": 10,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "游神的盟友",
+   "Tier": "",
+   "Samples": 320,
+   "AvgPlacement": 4.67,
+   "TopFourRate": 45.94,
+   "WinRate": 10.31,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "电火花 II",
+   "Tier": "",
+   "Samples": 318,
+   "AvgPlacement": 4.42,
+   "TopFourRate": 53.14,
+   "WinRate": 12.26,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "后期收益",
+   "Tier": "",
+   "Samples": 312,
+   "AvgPlacement": 4.8,
+   "TopFourRate": 42.95,
+   "WinRate": 20.51,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "双子守护神",
+   "Tier": "",
+   "Samples": 308,
+   "AvgPlacement": 4.31,
+   "TopFourRate": 54.55,
+   "WinRate": 11.69,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "生日聚会",
+   "Tier": "",
+   "Samples": 302,
+   "AvgPlacement": 5.3,
+   "TopFourRate": 34.11,
+   "WinRate": 9.93,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "人生切片",
+   "Tier": "",
+   "Samples": 295,
+   "AvgPlacement": 4.21,
+   "TopFourRate": 52.2,
+   "WinRate": 16.27,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "一枝独秀",
+   "Tier": "",
+   "Samples": 293,
+   "AvgPlacement": 4.99,
+   "TopFourRate": 39.25,
+   "WinRate": 11.6,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "强化宝盒",
+   "Tier": "",
+   "Samples": 292,
+   "AvgPlacement": 4.43,
+   "TopFourRate": 48.97,
+   "WinRate": 8.22,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "五杀乐队之冕",
+   "Tier": "",
+   "Samples": 289,
+   "AvgPlacement": 4.78,
+   "TopFourRate": 43.94,
+   "WinRate": 6.92,
+   "PlayRate": 0.03
+  },
+  {
+   "Name": "基础装备大冒险",
+   "Tier": "",
+   "Samples": 286,
+   "AvgPlacement": 3.83,
+   "TopFourRate": 65.38,
+   "WinRate": 13.29,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "纵深 I",
+   "Tier": "",
+   "Samples": 282,
+   "AvgPlacement": 4.41,
+   "TopFourRate": 51.77,
+   "WinRate": 15.6,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "利落保镖",
+   "Tier": "",
+   "Samples": 280,
+   "AvgPlacement": 4.88,
+   "TopFourRate": 38.93,
+   "WinRate": 10.71,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "拼盘天梯",
+   "Tier": "",
+   "Samples": 275,
+   "AvgPlacement": 4.03,
+   "TopFourRate": 60,
+   "WinRate": 16,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "重聚演出",
+   "Tier": "",
+   "Samples": 275,
+   "AvgPlacement": 5,
+   "TopFourRate": 39.64,
+   "WinRate": 10.18,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "清晰头脑",
+   "Tier": "",
+   "Samples": 273,
+   "AvgPlacement": 4.91,
+   "TopFourRate": 42.86,
+   "WinRate": 8.79,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "白银命运++",
+   "Tier": "",
+   "Samples": 263,
+   "AvgPlacement": 4.11,
+   "TopFourRate": 56.27,
+   "WinRate": 16.35,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "棱彩巡演：离子火花",
+   "Tier": "",
+   "Samples": 257,
+   "AvgPlacement": 4.79,
+   "TopFourRate": 35.41,
+   "WinRate": 19.84,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "远征",
+   "Tier": "",
+   "Samples": 245,
+   "AvgPlacement": 5.22,
+   "TopFourRate": 38.37,
+   "WinRate": 9.39,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "集中火力",
+   "Tier": "",
+   "Samples": 244,
+   "AvgPlacement": 4.19,
+   "TopFourRate": 56.97,
+   "WinRate": 12.7,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "对冲基金",
+   "Tier": "",
+   "Samples": 244,
+   "AvgPlacement": 5.41,
+   "TopFourRate": 36.07,
+   "WinRate": 9.02,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "秘法帮派 II++",
+   "Tier": "",
+   "Samples": 236,
+   "AvgPlacement": 4.33,
+   "TopFourRate": 52.97,
+   "WinRate": 13.14,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "暴击符文",
+   "Tier": "",
+   "Samples": 231,
+   "AvgPlacement": 4.79,
+   "TopFourRate": 46.32,
+   "WinRate": 5.19,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "独自升级",
+   "Tier": "",
+   "Samples": 227,
+   "AvgPlacement": 4.61,
+   "TopFourRate": 50.22,
+   "WinRate": 10.57,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "一，二，五！",
+   "Tier": "",
+   "Samples": 225,
+   "AvgPlacement": 4.97,
+   "TopFourRate": 40,
+   "WinRate": 8.89,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "生涯规划",
+   "Tier": "",
+   "Samples": 223,
+   "AvgPlacement": 4.8,
+   "TopFourRate": 43.05,
+   "WinRate": 18.83,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "高塔",
+   "Tier": "",
+   "Samples": 217,
+   "AvgPlacement": 3.83,
+   "TopFourRate": 65.9,
+   "WinRate": 12.9,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "盔甲架",
+   "Tier": "",
+   "Samples": 215,
+   "AvgPlacement": 4.93,
+   "TopFourRate": 41.86,
+   "WinRate": 10.23,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "星界赐福 I",
+   "Tier": "",
+   "Samples": 213,
+   "AvgPlacement": 4.38,
+   "TopFourRate": 52.58,
+   "WinRate": 12.68,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "拳击课程",
+   "Tier": "",
+   "Samples": 197,
+   "AvgPlacement": 4.65,
+   "TopFourRate": 48.22,
+   "WinRate": 13.2,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "有用之材 I",
+   "Tier": "",
+   "Samples": 197,
+   "AvgPlacement": 4.64,
+   "TopFourRate": 44.67,
+   "WinRate": 14.72,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "治疗法球 I",
+   "Tier": "",
+   "Samples": 192,
+   "AvgPlacement": 4.73,
+   "TopFourRate": 44.79,
+   "WinRate": 9.9,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "五杀乐队之环",
+   "Tier": "",
+   "Samples": 190,
+   "AvgPlacement": 4.57,
+   "TopFourRate": 47.37,
+   "WinRate": 9.47,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "秘法帮派 II+",
+   "Tier": "",
+   "Samples": 188,
+   "AvgPlacement": 4.52,
+   "TopFourRate": 53.72,
+   "WinRate": 5.85,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "来个好伙计！",
+   "Tier": "",
+   "Samples": 181,
+   "AvgPlacement": 4.87,
+   "TopFourRate": 38.12,
+   "WinRate": 6.08,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "投资策略 I",
+   "Tier": "",
+   "Samples": 176,
+   "AvgPlacement": 5.12,
+   "TopFourRate": 38.07,
+   "WinRate": 9.66,
+   "PlayRate": 0.02
+  },
+  {
+   "Name": "拥抱 I",
+   "Tier": "",
+   "Samples": 173,
+   "AvgPlacement": 4.23,
+   "TopFourRate": 56.65,
+   "WinRate": 10.98,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "三幻神",
+   "Tier": "",
+   "Samples": 172,
+   "AvgPlacement": 5.13,
+   "TopFourRate": 39.53,
+   "WinRate": 5.23,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "棱彩巡演：离子火花+",
+   "Tier": "",
+   "Samples": 163,
+   "AvgPlacement": 4.53,
+   "TopFourRate": 41.1,
+   "WinRate": 20.25,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "我欲成仙",
+   "Tier": "",
+   "Samples": 162,
+   "AvgPlacement": 4.99,
+   "TopFourRate": 37.65,
+   "WinRate": 7.41,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "金蛋",
+   "Tier": "",
+   "Samples": 155,
+   "AvgPlacement": 3.12,
+   "TopFourRate": 70.97,
+   "WinRate": 35.48,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "金色星光秀",
+   "Tier": "",
+   "Samples": 154,
+   "AvgPlacement": 4.98,
+   "TopFourRate": 37.01,
+   "WinRate": 5.19,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "幸运手套",
+   "Tier": "",
+   "Samples": 152,
+   "AvgPlacement": 4.65,
+   "TopFourRate": 51.32,
+   "WinRate": 9.21,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "迅击鼓手之冕",
+   "Tier": "",
+   "Samples": 152,
+   "AvgPlacement": 4.75,
+   "TopFourRate": 49.34,
+   "WinRate": 5.26,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "精心打造",
+   "Tier": "",
+   "Samples": 146,
+   "AvgPlacement": 3.9,
+   "TopFourRate": 60.27,
+   "WinRate": 16.44,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "知识下载 I",
+   "Tier": "",
+   "Samples": 146,
+   "AvgPlacement": 4.74,
+   "TopFourRate": 46.58,
+   "WinRate": 12.33,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "值得等待",
+   "Tier": "",
+   "Samples": 146,
+   "AvgPlacement": 5.29,
+   "TopFourRate": 34.25,
+   "WinRate": 5.48,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "丶掷骰犭王人灬",
+   "Tier": "",
+   "Samples": 144,
+   "AvgPlacement": 6.03,
+   "TopFourRate": 20.14,
+   "WinRate": 3.47,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "带之工匠 I",
+   "Tier": "",
+   "Samples": 143,
+   "AvgPlacement": 4.61,
+   "TopFourRate": 48.95,
+   "WinRate": 10.49,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "高瞻远瞩",
+   "Tier": "",
+   "Samples": 142,
+   "AvgPlacement": 4.77,
+   "TopFourRate": 46.48,
+   "WinRate": 12.68,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "稀有珍藏",
+   "Tier": "",
+   "Samples": 141,
+   "AvgPlacement": 4.59,
+   "TopFourRate": 42.55,
+   "WinRate": 15.6,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "绝境反击",
+   "Tier": "",
+   "Samples": 141,
+   "AvgPlacement": 5.83,
+   "TopFourRate": 28.37,
+   "WinRate": 0.71,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "投资策略 II",
+   "Tier": "",
+   "Samples": 138,
+   "AvgPlacement": 5.38,
+   "TopFourRate": 36.23,
+   "WinRate": 10.14,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "电火花 I",
+   "Tier": "",
+   "Samples": 134,
+   "AvgPlacement": 4.25,
+   "TopFourRate": 51.49,
+   "WinRate": 17.91,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "爵士乐之环",
+   "Tier": "",
+   "Samples": 133,
+   "AvgPlacement": 5.35,
+   "TopFourRate": 32.33,
+   "WinRate": 4.51,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "离子火花之环",
+   "Tier": "",
+   "Samples": 132,
+   "AvgPlacement": 4.63,
+   "TopFourRate": 40.91,
+   "WinRate": 11.36,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "值得等待 II",
+   "Tier": "",
+   "Samples": 130,
+   "AvgPlacement": 4.8,
+   "TopFourRate": 40.77,
+   "WinRate": 12.31,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "化痛苦为激情",
+   "Tier": "",
+   "Samples": 130,
+   "AvgPlacement": 5.23,
+   "TopFourRate": 35.38,
+   "WinRate": 12.31,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "假人祭品",
+   "Tier": "",
+   "Samples": 126,
+   "AvgPlacement": 4.59,
+   "TopFourRate": 46.83,
+   "WinRate": 11.9,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "洗耳恭听",
+   "Tier": "",
+   "Samples": 126,
+   "AvgPlacement": 5.17,
+   "TopFourRate": 34.13,
+   "WinRate": 8.73,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "属性叠属性 II",
+   "Tier": "",
+   "Samples": 119,
+   "AvgPlacement": 4.82,
+   "TopFourRate": 43.7,
+   "WinRate": 13.45,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "灵活摇摆",
+   "Tier": "",
+   "Samples": 119,
+   "AvgPlacement": 5.61,
+   "TopFourRate": 29.41,
+   "WinRate": 7.56,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "举高点，提伯斯！我看不到舞台",
+   "Tier": "",
+   "Samples": 118,
+   "AvgPlacement": 5.14,
+   "TopFourRate": 37.29,
+   "WinRate": 4.24,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "变形重组器",
+   "Tier": "",
+   "Samples": 115,
+   "AvgPlacement": 5.06,
+   "TopFourRate": 36.52,
+   "WinRate": 6.96,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "股东大会",
+   "Tier": "",
+   "Samples": 110,
+   "AvgPlacement": 5.85,
+   "TopFourRate": 27.27,
+   "WinRate": 5.45,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "救生员值班中",
+   "Tier": "",
+   "Samples": 109,
+   "AvgPlacement": 5.39,
+   "TopFourRate": 27.52,
+   "WinRate": 4.59,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "爆梗重拳",
+   "Tier": "",
+   "Samples": 108,
+   "AvgPlacement": 4.51,
+   "TopFourRate": 47.22,
+   "WinRate": 9.26,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "奇异二重奏",
+   "Tier": "",
+   "Samples": 107,
+   "AvgPlacement": 4.81,
+   "TopFourRate": 44.86,
+   "WinRate": 11.21,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "股东大会+",
+   "Tier": "",
+   "Samples": 107,
+   "AvgPlacement": 5.08,
+   "TopFourRate": 35.51,
+   "WinRate": 10.28,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "编舞师之环",
+   "Tier": "",
+   "Samples": 103,
+   "AvgPlacement": 4.25,
+   "TopFourRate": 55.34,
+   "WinRate": 10.68,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "离子火花之冕",
+   "Tier": "",
+   "Samples": 102,
+   "AvgPlacement": 4.6,
+   "TopFourRate": 43.14,
+   "WinRate": 13.73,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "迅击鼓手之环",
+   "Tier": "",
+   "Samples": 97,
+   "AvgPlacement": 5.03,
+   "TopFourRate": 40.21,
+   "WinRate": 2.06,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "宝宝学院",
+   "Tier": "",
+   "Samples": 93,
+   "AvgPlacement": 4.66,
+   "TopFourRate": 50.54,
+   "WinRate": 9.68,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "腐蚀",
+   "Tier": "",
+   "Samples": 87,
+   "AvgPlacement": 4.49,
+   "TopFourRate": 49.43,
+   "WinRate": 16.09,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "锻造挚友",
+   "Tier": "",
+   "Samples": 85,
+   "AvgPlacement": 5.35,
+   "TopFourRate": 37.65,
+   "WinRate": 5.88,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "我又蹦又唱",
+   "Tier": "",
+   "Samples": 84,
+   "AvgPlacement": 5.17,
+   "TopFourRate": 35.71,
+   "WinRate": 7.14,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "应急护甲 II",
+   "Tier": "",
+   "Samples": 83,
+   "AvgPlacement": 4.9,
+   "TopFourRate": 43.37,
+   "WinRate": 7.23,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "真实伤害之冕",
+   "Tier": "",
+   "Samples": 82,
+   "AvgPlacement": 4.8,
+   "TopFourRate": 45.12,
+   "WinRate": 10.98,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "舞蹈派对",
+   "Tier": "",
+   "Samples": 80,
+   "AvgPlacement": 5.59,
+   "TopFourRate": 28.75,
+   "WinRate": 7.5,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "在剧院中永生",
+   "Tier": "",
+   "Samples": 77,
+   "AvgPlacement": 5.58,
+   "TopFourRate": 32.47,
+   "WinRate": 3.9,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "水乳交融",
+   "Tier": "",
+   "Samples": 76,
+   "AvgPlacement": 4.53,
+   "TopFourRate": 51.32,
+   "WinRate": 7.89,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "狂斧渐强音",
+   "Tier": "",
+   "Samples": 76,
+   "AvgPlacement": 4.74,
+   "TopFourRate": 48.68,
+   "WinRate": 6.58,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "等待得值",
+   "Tier": "",
+   "Samples": 76,
+   "AvgPlacement": 4.63,
+   "TopFourRate": 47.37,
+   "WinRate": 18.42,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "属性叠属性",
+   "Tier": "",
+   "Samples": 69,
+   "AvgPlacement": 5.22,
+   "TopFourRate": 39.13,
+   "WinRate": 8.7,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "秘法帮派 II",
+   "Tier": "",
+   "Samples": 67,
+   "AvgPlacement": 5.3,
+   "TopFourRate": 38.81,
+   "WinRate": 1.49,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "心之钢之冕",
+   "Tier": "",
+   "Samples": 64,
+   "AvgPlacement": 4.98,
+   "TopFourRate": 39.06,
+   "WinRate": 7.81,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "赶海",
+   "Tier": "",
+   "Samples": 62,
+   "AvgPlacement": 5.55,
+   "TopFourRate": 29.03,
+   "WinRate": 4.84,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "棱彩巡演：五杀乐队",
+   "Tier": "",
+   "Samples": 61,
+   "AvgPlacement": 4.49,
+   "TopFourRate": 49.18,
+   "WinRate": 6.56,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "跟上节奏",
+   "Tier": "",
+   "Samples": 61,
+   "AvgPlacement": 4.66,
+   "TopFourRate": 47.54,
+   "WinRate": 13.11,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "应急护甲 I",
+   "Tier": "",
+   "Samples": 60,
+   "AvgPlacement": 4.83,
+   "TopFourRate": 45,
+   "WinRate": 5,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "舞者之冕",
+   "Tier": "",
+   "Samples": 60,
+   "AvgPlacement": 5.02,
+   "TopFourRate": 40,
+   "WinRate": 3.33,
+   "PlayRate": 0.01
+  },
+  {
+   "Name": "大触打击乐之冕",
+   "Tier": "",
+   "Samples": 58,
+   "AvgPlacement": 5.66,
+   "TopFourRate": 29.31,
+   "WinRate": 1.72,
+   "PlayRate": 0.01
+  }
+ ]
+}
