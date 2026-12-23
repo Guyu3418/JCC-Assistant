@@ -133,7 +133,6 @@ JCC-Assistant 是一个局内**阵容 / 装备提示 + 自动化操作**的辅�
 | 识别一直未命中 | 先按第 2 节标定；再点「开始诊断」看裁图是否截到商店槽位 |
 | 海克斯不高亮 | 先去强化符文界面点「开始诊断」看 3 张卡的 OCR 文本；名字不对就调绿色识别框；目标要在工坊「海克斯」里选过 |
 | 改了阵容没生效 | 不会自动保存：点工坊或面板右上角「保存」；切换阵容会丢掉未保存的改动 |
-| WeGame 版金铲铲读不到阵容码 | 确认游戏 Cache 与 net 日志已生成（至少进过一次游戏）；路径是 `WeGameApps\rail_apps\<应用目录>\jkchess_hd_Data` |
 
 ---
 
@@ -145,7 +144,6 @@ JCC-Assistant 是一个局内**阵容 / 装备提示 + 自动化操作**的辅�
 | `%APPDATA%\JCC-Assistant\state.json` | 上次状态（当前赛季、启用阵容、窗口位置等） |
 | `%APPDATA%\JCC-Assistant\lineups\<赛季>\LineUps.json` | 你的阵容 |
 | `%APPDATA%\JCC-Assistant\corrections_override.json` | 你的 OCR 纠错 / 装备别名覆盖 |
-| `%APPDATA%\JCC-Assistant\cache\` | 金铲铲码缓存（`JccLineUpCodeCache.json`）、推荐缓存、诊断截图 |
 | `%APPDATA%\JCC-Assistant\seasons\<赛季>\` | 你对英雄 / 装备数据的修改（用户覆盖层） |
 | `%APPDATA%\JCC-Assistant\backups\` | 备份 zip |
 | `resources\`（随包，只读） | 官方赛季数据（`HeroDatas\<赛季>\`、`HexData\<赛季>\`）、识别模型、图标、纠正表 |
@@ -161,7 +159,7 @@ JCC-Assistant 是一个局内**阵容 / 装备提示 + 自动化操作**的辅�
 ### 1.2.3（自 1.2.1 起）
 
 **支持 WeGame 安装的金铲铲**
-- WeGame 安装的金铲铲之战（`WeGameApps\rail_apps\<应用目录>\jkchess_hd_Data`）现在也能自动识别：本机缓存与游戏网络日志里的阵容码可以正常解析，不再只认独立安装包的路径。
+- WeGame 安装的金铲铲之战（WeGameApps\rail_apps\<应用目录>）现在也能自动识别：本机缓存与游戏网络日志里的阵容码可以正常解析，不再只认独立安装包的路径。
 
 **新增：召唤物占位**
 - 阵容工坊英雄池里多了「召唤物」按钮（羁绊筛选旁边）：左键加一份、右键减一份，带 ×N 计数，头像用随包的召唤物图标。
