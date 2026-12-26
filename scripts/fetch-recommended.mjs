@@ -139,7 +139,16 @@ async function datatftMaps() {
     if (item.key && name) equipNameByKey.set(item.key, name)
     if (item.key && item.type2) equipTypeByKey.set(item.key, item.type2)
   }
-  return { heroByCode, heroes, equipNameByCode, equipNameByKey, equipTypeByKey }
+  const hexNameByCode = new Map()
+  for (const grp of h5[`hexs${SEASON}`] ?? []) {
+    const items = Array.isArray(grp) ? grp : [grp]
+    for (const h of items) {
+      const code = String(h?.code ?? '').trim()
+      const name = String(h?.name ?? '').trim()
+      if (code.length === 2 && name) hexNameByCode.set(code, name)
+    }
+  }
+  return { heroByCode, heroes, equipNameByCode, equipNameByKey, equipTypeByKey, hexNameByCode }
 }
 
 const POSITION_CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!<>.'
@@ -313,6 +322,43 @@ async function fetchDatatft() {
     } catch (error) {
       console.warn(`datatft detail ${hero.name} failed: ${error.message}`)
       if (error.rateLimited) break
+    }
+  }
+  // 海克斯评级（补充 maomitft/dataj：按 datatft 2 字符代码解析 S/A/B/C/D）
+  if (maps.hexNameByCode.size > 0) {
+    try {
+      const cfg = await getJson(`${DATATFT_API}/augment-tier/config?platform=jcc&season=${SEASON}`)
+      const tierMap = new Map()
+      const tiersObj = cfg?.data?.tiers ?? cfg?.data ?? {}
+      for (const tierName of ['S', 'A', 'B', 'C', 'D']) {
+        const raw = tiersObj[tierName] ?? tiersObj[tierName.toLowerCase()]
+        if (typeof raw !== 'string') continue
+        for (let i = 0; i + 1 < raw.length; i += 2) {
+          const ch = raw[i]
+          if (ch === '(' || ch === '[') {
+            const close = ch === '(' ? ')' : ']'
+            const end = raw.indexOf(close, i + 1)
+            i = end === -1 ? raw.length : end - 1
+            continue
+          }
+          const code = raw.slice(i, i + 2)
+          const name = maps.hexNameByCode.get(code)
+          if (name && !tierMap.has(name)) tierMap.set(name, tierName)
+        }
+      }
+      for (const name of maps.hexNameByCode.values()) {
+        result.hexes.push({
+          Name: name,
+          Tier: tierMap.get(name) ?? '',
+          Samples: 0,
+          AvgPlacement: 0,
+          TopFourRate: 0,
+          WinRate: 0,
+          PlayRate: 0,
+        })
+      }
+    } catch (error) {
+      console.warn(`datatft augment-tier failed: ${error.message}`)
     }
   }
   return result
@@ -597,12 +643,29 @@ for (const [sourceName, bucket] of [
     }
   }
 }
-// 海克斯优先 maomitft（唯一带 Tier 评级的源）；dataj 的 /stats/hex 只有统计没有 tier，仅作兜底。
-let hexes = maomi.hexes
+// 海克斯优先 maomitft（带 Tier 评级与统计）；dataj 兜底；再用 datatft 补全缺失海克斯与评级。
+let hexes = [...maomi.hexes]
 let hexesSource = 'maomitft'
 if (hexes.length === 0 && dataj.hexes.length > 0) {
-  hexes = dataj.hexes
+  hexes = [...dataj.hexes]
   hexesSource = 'dataj'
+}
+if (datatft.hexes.length > 0) {
+  if (hexes.length === 0) {
+    hexes = [...datatft.hexes]
+    hexesSource = 'datatft'
+  } else {
+    const seen = new Set(hexes.map((h) => h.Name))
+    let added = 0
+    for (const h of datatft.hexes) {
+      if (!seen.has(h.Name)) {
+        hexes.push(h)
+        seen.add(h.Name)
+        added += 1
+      }
+    }
+    if (added > 0) hexesSource = `${hexesSource}+datatft`
+  }
 }
 
 const output = {
