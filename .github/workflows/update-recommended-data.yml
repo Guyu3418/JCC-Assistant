@@ -45,7 +45,7 @@ jobs:
             sleep 10
           done
           test "$ok" = 1
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: '22'
       - name: Fetch and merge recommended data (3 tries)
@@ -79,7 +79,7 @@ jobs:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
         run: |
           set -e
-          if [ -z "$GITEE_TOKEN" ]; then echo 'GITEE_TOKEN secret missing'; exit 1; fi
+          if [ -z "$GITEE_TOKEN" ]; then echo '::warning::GITEE_TOKEN secret missing; skipping Gitee mirror'; exit 0; fi
           if [ ! -f "data/recommended/s${SEASON}.json" ]; then echo 'data file missing'; exit 0; fi
           rm -rf /tmp/gitee-data
           mkdir -p /tmp/gitee-data/data/recommended
