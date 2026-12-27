@@ -2,9 +2,9 @@ name: update-recommended-data
 
 on:
   schedule:
-    - cron: '17 0 * * 1'
-    # 周四补跑：源级缓存 6 天内且完整时不访问站点（周一失败才真正重抓）
-    - cron: '17 0 * * 4'
+    # 每天 00:17 UTC（北京时间 08:17）检查一次：
+    # 周一正常更新；若周一抓取失败，则周二~周日每天自动重试；成功后当周跳过，等下周一再更新。
+    - cron: '17 0 * * *'
   workflow_dispatch:
     inputs:
       season:
@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: update-recommended-data
@@ -29,8 +30,31 @@ jobs:
       GITEE_DATA_REPO: ${{ vars.GITEE_DATA_REPO || 'jcc-assistant-data' }}
       GH_TOKEN: ${{ github.token }}
     steps:
+      # 周一更新 + 失败次日顺延重试：若本周（周一 00:00 UTC 起）已有成功运行则跳过。
+      - name: Weekly guard (run on Monday, retry daily after failure until success)
+        id: guard
+        run: |
+          set -e
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "manual dispatch -> run now"
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          dow=$(date -u +%u)
+          week_start=$(date -u -d "-$((dow - 1)) days 00:00:00" +%Y-%m-%dT%H:%M:%SZ)
+          last_ok=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/update-recommended-data.yml/runs?status=success&per_page=20" \
+            --jq '[.workflow_runs[].created_at] | max // empty' 2>/dev/null || true)
+          echo "week_start=$week_start last_success=$last_ok"
+          if [ -n "$last_ok" ] && [[ ! "$last_ok" < "$week_start" ]]; then
+            echo "already succeeded this week -> skip"
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "no success yet this week -> run (Monday or daily retry)"
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          fi
       # 仓库是 sha256 对象格式，actions/checkout 会 git init 成 sha1 导致 "mismatched algorithms"
       - name: Checkout (sha256-safe, 3 tries)
+        if: steps.guard.outputs.should_run == 'true'
         run: |
           set -e
           ok=0
@@ -46,9 +70,11 @@ jobs:
           done
           test "$ok" = 1
       - uses: actions/setup-node@v6
+        if: steps.guard.outputs.should_run == 'true'
         with:
           node-version: '22'
       - name: Fetch and merge recommended data (3 tries)
+        if: steps.guard.outputs.should_run == 'true'
         run: |
           set -e
           ok=0
@@ -59,6 +85,7 @@ jobs:
           done
           test "$ok" = 1
       - name: Commit data to GitHub (3 tries)
+        if: steps.guard.outputs.should_run == 'true'
         run: |
           set -e
           git add -f "data/recommended/s${SEASON}.json"
@@ -75,6 +102,7 @@ jobs:
           done
           exit 1
       - name: Mirror data to Gitee (3 tries)
+        if: steps.guard.outputs.should_run == 'true'
         env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
         run: |
